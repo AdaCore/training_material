@@ -119,26 +119,40 @@ Legality Checking
 
   - Need to fix to go beyond this step
 
-  .. code:: error
+* Example
 
-    <expr> cannot depend on variable input <var>
+  .. code:: Ada
+    :number-lines: 5
 
-  - May include fix
+    Global : Integer := 123;
 
-    .. code:: error
-      :font-size: tiny
+    type Buffer is record
+       Maximum : Integer := Global;
+    end record;
 
-      use instead a constant initialized to the expression with variable input
-
-    *apply the suggested fix*
-
-  - May include *explain code*
+  * First line describes the failure
 
     .. code:: error
+      :font-size: footnotesize
 
-      [E0007]
+      example.ads:8:28: error: default initialization cannot depend
+         on variable input "Global"[#0] [E0007]
 
-    *run* :command:`gnatprove --explain=E0007` *for more information*
+  * Then a possible solution is suggested
+
+    .. code:: error
+      :font-size: footnotesize
+
+      example.ads:8:28: error: use instead a constant initialized
+         to the expression with variable input
+
+  * Finally instructions on getting a full explanation
+
+    .. code:: error
+      :font-size: footnotesize
+
+      example.ads:8:28: error: launch "gnatprove --explain=E0007"
+         for more information
 
 * Includes ownership checking, detailed in course on Pointer Programs
 
