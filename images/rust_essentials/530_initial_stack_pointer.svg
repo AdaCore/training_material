@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="352" viewBox="0 0 1040 352" role="img" aria-labelledby="title desc">
+  <title id="title">Aligned versus correctly positioned initial stack pointer</title>
+  <desc id="desc">Example with eight-byte alignment and a downward-growing stack. The reserved stack occupies byte addresses 1024 through 2047. The initial stack pointer must be the exclusive upper boundary, 2048. Both 2048 and 512 are aligned, but 512 points into unrelated RAM and does not satisfy the initial-position rule. Arrows show alternative initial pointer values, not stack growth.</desc>
+  <defs>
+    <marker id="correct-arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L14 7 L0 14 Z" fill="#467B4D"/></marker>
+    <marker id="incorrect-arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L14 7 L0 14 Z" fill="#B54835"/></marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553">
+    <text x="183" y="31" font-size="27" text-anchor="end" font-weight="bold">Address</text>
+    <rect x="218" y="75" width="354" height="255" rx="10" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <rect x="218" y="75" width="354" height="145" rx="10" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <line x1="218" y1="220" x2="572" y2="220" stroke="#17345F" stroke-width="3"/>
+    <g font-family="DejaVu Sans Mono, monospace" font-size="30" text-anchor="end">
+      <text x="191" y="85">2048</text>
+      <text x="191" y="230">1024</text>
+      <text x="191" y="302.5">512</text>
+    </g>
+    <g stroke="#17345F" stroke-width="2.5">
+      <path d="M200 75 H218 M200 220 H218 M200 292.5 H218"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="395" y="139" font-size="32" font-weight="bold">Stack region</text>
+      <text x="395" y="178" font-size="28">Bytes 1024 to 2047</text>
+      <text x="395" y="266" font-size="29" font-weight="bold">Other RAM</text>
+    </g>
+    <line x1="218" y1="292.5" x2="572" y2="292.5" stroke="#B54835" stroke-width="2.5" stroke-dasharray="8 6"/>
+    <path d="M641 75 H577" fill="none" stroke="#467B4D" stroke-width="4" marker-end="url(#correct-arrow)"/>
+    <path d="M641 292.5 H577" fill="none" stroke="#B54835" stroke-width="4" marker-end="url(#incorrect-arrow)"/>
+    <rect x="641" y="15" width="383" height="120" rx="14" fill="#E8F4EA" stroke="#5E9F68" stroke-width="3"/>
+    <rect x="641" y="232.5" width="383" height="115" rx="14" fill="#F8E8E4" stroke="#B54835" stroke-width="3"/>
+    <g text-anchor="middle">
+      <text x="832" y="48" font-size="31" font-family="DejaVu Sans Mono, monospace" font-weight="bold">SP = 2048</text>
+      <text x="832" y="82" font-size="27">256 &#215; 8: aligned</text>
+      <text x="832" y="116" font-size="26" font-weight="bold" fill="#315D37">Correct initial position</text>
+      <text x="832" y="264.5" font-size="31" font-family="DejaVu Sans Mono, monospace" font-weight="bold">SP = 512</text>
+      <text x="832" y="296.5" font-size="27">64 &#215; 8: aligned</text>
+      <text x="832" y="330.5" font-size="26" font-weight="bold" fill="#973A29">Wrong initial position</text>
+    </g>
+  </g>
+</svg>

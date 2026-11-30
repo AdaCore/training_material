@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="385" viewBox="0 0 1040 385" role="img" aria-labelledby="title desc">
+  <title id="title">From reset to application entry</title>
+  <desc id="desc">Reset leads to a hardware-defined start, possibly boot firmware, then startup support, which prepares the environment before transferring control to the application entry function.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#17345F"/></marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553" text-anchor="middle">
+    <rect x="16" y="30" width="230" height="112" rx="15" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="131" y="73" font-size="32" font-weight="bold">Reset</text>
+    <text x="131" y="111" font-size="24">Hardware event</text>
+    <rect x="288" y="30" width="452" height="112" rx="15" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="514" y="72" font-size="31" font-weight="bold">Hardware-defined start</text>
+    <text x="514" y="111" font-size="25">May run boot firmware</text>
+    <path d="M246 86 H284" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M514 142 V191" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <rect x="288" y="194" width="452" height="147" rx="15" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="514" y="237" font-size="32" font-weight="bold">Startup support</text>
+    <text x="514" y="278" font-size="25">Prepare stack</text>
+    <text x="514" y="313" font-size="25">Initialize static data</text>
+    <rect x="791" y="194" width="233" height="147" rx="15" fill="#E8F4EA" stroke="#5E9F68" stroke-width="3"/>
+    <text x="908" y="244" font-size="28" font-weight="bold">Application</text>
+    <text x="908" y="279" font-size="28" font-weight="bold">entry</text>
+    <text x="908" y="315" font-size="23">Rust function</text>
+    <path d="M740 268 H787" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <text x="514" y="374" font-size="24" fill="#526B82">Example sequence for a fictional bare-metal target</text>
+  </g>
+</svg>
