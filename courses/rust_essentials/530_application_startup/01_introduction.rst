@@ -6,11 +6,18 @@ Introduction
 Topics Covered
 ----------------
 
-* Topic 1
+**What must be ready at entry, and who prepares it?**
 
-  - Subtopic 1a
+* **From Reset to Entry**
 
-* Topic 2
+  - Startup responsibilities and transfer of control
 
-  - Subtopic 2a
+* **Execution Environment**
 
+  - Stack setup and static data initialization
+
+  - Build-time and run-time responsibilities
+
+* **Application Entry Point**
+
+  - Entry function, startup contract and verification
