@@ -1,6 +1,6 @@
-**********************
-Application Behavior
-**********************
+***********************
+Application Behaviour
+***********************
 .. container:: PRELUDE BEGIN
 
 .. container:: PRELUDE ROLES
@@ -32,4 +32,7 @@ Application Behavior
 .. container:: PRELUDE END
 
 .. include:: 540_application_behavior/01_introduction.rst
+.. include:: 540_application_behavior/02_runtime_support.rst
+.. include:: 540_application_behavior/03_errors_and_panics.rst
+.. include:: 540_application_behavior/04_panic_response.rst
 .. include:: 540_application_behavior/99_summary.rst

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="support-title support-desc">
+  <title id="support-title">Examples of three sources of run-time support</title>
+  <desc id="support-desc">Three comparison rows pair responsibilities with concrete operations: array indexing requires bounds semantics, returning an error uses Result from core, and sending text requires an output destination. Rows classify responsibilities, not execution layers. An operation can depend on multiple sources of support.</desc>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553">
+    <rect x="16" y="16" width="1008" height="82" rx="14" fill="#D7E8F2" stroke="#17345F" stroke-width="2.5"/>
+    <line x1="430" y1="30" x2="430" y2="84" stroke="#B8D5E6" stroke-width="2.5"/>
+    <text x="40" y="67" font-size="31" font-weight="600">Language + compiler</text>
+    <text x="455" y="67" font-size="29">Array indexing: bounds checks</text>
+
+    <rect x="16" y="112" width="1008" height="82" rx="14" fill="#E9F2F8" stroke="#17345F" stroke-width="2.5"/>
+    <line x1="430" y1="126" x2="430" y2="180" stroke="#B8D5E6" stroke-width="2.5"/>
+    <text x="40" y="163" font-size="31" font-weight="600">core library</text>
+    <text x="455" y="163" font-size="29">Returning an error via Result</text>
+
+    <rect x="16" y="208" width="1008" height="82" rx="14" fill="#E8F4EA" stroke="#5E9F68" stroke-width="2.5"/>
+    <line x1="430" y1="222" x2="430" y2="276" stroke="#B8D5E6" stroke-width="2.5"/>
+    <text x="40" y="259" font-size="30" font-weight="600">Platform / application</text>
+    <text x="455" y="259" font-size="29">Sending text: output destination</text>
+
+    <text x="520" y="330" font-size="28" text-anchor="middle">One operation may need more than one source of support</text>
+  </g>
+</svg>
