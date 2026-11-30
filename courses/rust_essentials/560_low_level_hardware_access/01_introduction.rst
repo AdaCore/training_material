@@ -6,11 +6,16 @@ Introduction
 Topics Covered
 ----------------
 
-* Topic 1
+* **From a Register Map to an Access**
 
-  - Subtopic 1a
+  - Addresses, access rules and bit masks
 
-* Topic 2
+* **Volatile Reads and Writes**
 
-  - Subtopic 2a
+  - Reading the button and updating the LED
+  - Guarantees and limits of volatile operations
 
+* **Justifying the Unsafe Boundary**
+
+  - Rust safety obligations and hardware protocol
+  - Compilation and target validation

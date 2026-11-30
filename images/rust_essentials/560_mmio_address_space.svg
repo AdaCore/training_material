@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255" role="img" aria-labelledby="title desc">
+  <title id="title">Memory-mapped input/output</title>
+  <desc id="desc">Processor issues an addressed read or write. Address decoding selects RAM or a peripheral register.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17345F"/></marker></defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553" text-anchor="middle">
+    <rect x="14" y="65" width="205" height="120" rx="13" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="116" y="115" font-size="27" font-weight="600" fill="#1C3553">Processor</text>
+    <text x="116" y="152" font-size="22" font-weight="400" fill="#1C3553">Read / write</text>
+    <rect x="335" y="65" width="228" height="120" rx="13" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="449" y="113" font-size="26" font-weight="600" fill="#1C3553">Address</text>
+    <text x="449" y="149" font-size="26" font-weight="600" fill="#1C3553">decoding</text>
+    <rect x="680" y="15" width="206" height="93" rx="13" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="783" y="69" font-size="27" font-weight="600" fill="#1C3553">RAM</text>
+    <rect x="680" y="145" width="206" height="93" rx="13" fill="#E4F1E7" stroke="#6B9E6A" stroke-width="3"/>
+    <text x="783" y="181" font-size="25" font-weight="600" fill="#1C3553">Peripheral</text>
+    <text x="783" y="212" font-size="23" font-weight="400" fill="#1C3553">register</text>
+    <line x1="219" y1="125" x2="335" y2="125" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="277" y="104" font-size="20" font-weight="400" fill="#1C3553">Address</text>
+    <path d="M563 105 H620 V61 H680" fill="none" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M563 145 H620 V191 H680" fill="none" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255" role="img" aria-labelledby="title desc">
+  <title id="title">Front panel signal flow</title>
+  <desc id="desc">Button high while pressed drives PA6 input. PA5 output drives the status LED high.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17345F"/></marker></defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553" text-anchor="middle">
+    <rect x="12" y="50" width="235" height="152" rx="13" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="129" y="85" font-size="26" font-weight="600" fill="#1C3553">Push-button</text>
+    <text x="129" y="120" font-size="23" font-weight="400" fill="#1C3553">Pressed = high</text>
+    <text x="129" y="155" font-size="23" font-weight="400" fill="#1C3553">Released = low</text>
+    <rect x="335" y="38" width="230" height="175" rx="13" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="450" y="75" font-size="27" font-weight="600" fill="#1C3553">GPIO port A</text>
+    <text x="450" y="111" font-size="24" font-weight="400" fill="#1C3553">PA6: input</text>
+    <text x="450" y="154" font-size="24" font-weight="400" fill="#1C3553">PA5: output</text>
+    <rect x="653" y="50" width="235" height="152" rx="13" fill="#E4F1E7" stroke="#6B9E6A" stroke-width="3"/>
+    <text x="770" y="85" font-size="26" font-weight="600" fill="#1C3553">Status LED</text>
+    <text x="770" y="120" font-size="24" font-weight="400" fill="#1C3553">High = on</text>
+    <text x="770" y="155" font-size="24" font-weight="400" fill="#1C3553">Low = off</text>
+    <line x1="247" y1="109" x2="335" y2="109" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="565" y1="154" x2="653" y2="154" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="291" y="90" font-size="25" font-weight="400" fill="#1C3553">Signal</text>
+    <text x="609" y="134" font-size="25" font-weight="400" fill="#1C3553">Level</text>
+  </g>
+</svg>

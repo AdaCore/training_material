@@ -32,4 +32,7 @@ Low Level Hardware Access
 .. container:: PRELUDE END
 
 .. include:: 560_low_level_hardware_access/01_introduction.rst
+.. include:: 560_low_level_hardware_access/02_from_a_register_map_to_an_access.rst
+.. include:: 560_low_level_hardware_access/03_volatile_reads_and_writes.rst
+.. include:: 560_low_level_hardware_access/04_justifying_the_unsafe_boundary.rst
 .. include:: 560_low_level_hardware_access/99_summary.rst

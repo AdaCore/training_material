@@ -6,11 +6,21 @@ Summary
 What We Covered
 -----------------
 
-* Topic 1
+* **From a Register Map to an Access**
 
-  - Subtopic 1a
+  - Register map defines addresses and access rules
+  - Bit masks select the bits to read or update
 
-* Topic 2
+* **Volatile Reads and Writes**
 
-  - Subtopic 2a
+  - Volatile APIs support external MMIO
+  - Compiler preserves volatile accesses
+  - Read-modify-write depends on register semantics
+  - Volatile alone does not coordinate competing updates
+  - Repeated updates use fresh button samples
 
+* **Justifying the Unsafe Boundary**
+
+  - Justify accesses using code, register map and platform
+  - Caller maintains the unsafe function contract
+  - Compilation cannot prove correct physical access

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-labelledby="title desc">
+  <title id="title">Lost update during read-modify-write</title>
+  <desc id="desc">Button was sampled as pressed. Our code reads OUT as 0x01, another context sets bit 1 by writing 0x03, then our code computes current | LED_MASK using the old value 0x01 and writes 0x21 instead of 0x23.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#17345F"/></marker></defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553" text-anchor="middle">
+    <text x="450" y="30" font-size="28" font-weight="600" fill="#1C3553">OUT initially = 0x01</text>
+    <rect x="10" y="55" width="265" height="175" rx="13" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="142" y="91" font-size="26" font-weight="600" fill="#1C3553">Our read</text>
+    <text x="142" y="135" font-size="25" font-weight="400" fill="#1C3553">current = 0x01</text>
+    <text x="142" y="185" font-size="26" font-weight="400" fill="#1C3553">Bit 1 clear</text>
+    <rect x="318" y="55" width="265" height="175" rx="13" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="450" y="91" font-size="26" font-weight="600" fill="#1C3553">Other writer</text>
+    <text x="450" y="135" font-size="25" font-weight="400" fill="#1C3553">OUT = 0x03</text>
+    <text x="450" y="185" font-size="26" font-weight="400" fill="#1C3553">Sets bit 1</text>
+    <rect x="625" y="55" width="265" height="175" rx="13" fill="#FBE6CE" stroke="#B36B29" stroke-width="3"/>
+    <text x="757" y="91" font-size="26" font-weight="600" fill="#1C3553">Our write</text>
+    <text x="757" y="124" font-size="22" font-weight="400" fill="#1C3553">current | LED_MASK</text>
+    <text x="757" y="154" font-size="22" font-weight="400" fill="#1C3553">0x01 | 0x20 = 0x21</text>
+    <text x="757" y="188" font-size="24" font-weight="400" fill="#1C3553">OUT = 0x21</text>
+    <text x="757" y="215" font-size="22" font-weight="600" fill="#1C3553">Bit 1 lost</text>
+    <line x1="275" y1="143" x2="318" y2="143" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="583" y1="143" x2="625" y2="143" stroke="#17345F" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="450" y="273" font-size="27" font-weight="600" fill="#1C3553">Expected if both changes survive: 0x23</text>
+  </g>
+</svg>

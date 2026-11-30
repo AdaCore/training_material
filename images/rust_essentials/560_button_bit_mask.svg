@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="207" viewBox="0 0 900 207" role="img" aria-labelledby="title desc">
+  <title id="title">Selecting button bit 6</title>
+  <desc id="desc">The eight low bits of sample 0x41 are ANDed with mask 0x40. Only bit 6 remains set, so the result is nonzero.</desc>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553">
+    <text x="339" y="25" font-size="24" text-anchor="middle">7</text>
+    <text x="393" y="25" font-size="24" text-anchor="middle">6</text>
+    <text x="447" y="25" font-size="24" text-anchor="middle">5</text>
+    <text x="501" y="25" font-size="24" text-anchor="middle">4</text>
+    <text x="555" y="25" font-size="24" text-anchor="middle">3</text>
+    <text x="609" y="25" font-size="24" text-anchor="middle">2</text>
+    <text x="663" y="25" font-size="24" text-anchor="middle">1</text>
+    <text x="717" y="25" font-size="24" text-anchor="middle">0</text>
+    <text x="18" y="25" font-size="22" fill="#526B82">Bit position</text>
+    <text x="18" y="67" font-size="26" font-weight="600">Sample (levels)</text>
+    <text x="879" y="67" font-size="26" text-anchor="end">0x41</text>
+    <rect x="315" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="339" y="67" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="369" y="36" width="48" height="43" rx="6" fill="#B8D5E6" stroke="#17345F" stroke-width="3"/>
+    <text x="393" y="67" font-size="28" text-anchor="middle" font-weight="600">1</text>
+    <rect x="423" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="447" y="67" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="477" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="501" y="67" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="531" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="555" y="67" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="585" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="609" y="67" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="639" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="663" y="67" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="693" y="36" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="717" y="67" font-size="28" text-anchor="middle" font-weight="400">1</text>
+    <text x="18" y="122" font-size="26" font-weight="600">AND mask</text>
+    <text x="879" y="122" font-size="26" text-anchor="end">0x40</text>
+    <rect x="315" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="339" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="369" y="91" width="48" height="43" rx="6" fill="#B8D5E6" stroke="#17345F" stroke-width="3"/>
+    <text x="393" y="122" font-size="28" text-anchor="middle" font-weight="600">1</text>
+    <rect x="423" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="447" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="477" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="501" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="531" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="555" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="585" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="609" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="639" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="663" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="693" y="91" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="717" y="122" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <text x="18" y="187" font-size="26" font-weight="600">Result</text>
+    <text x="879" y="187" font-size="26" text-anchor="end">0x40</text>
+    <rect x="315" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="339" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="369" y="156" width="48" height="43" rx="6" fill="#B8D5E6" stroke="#17345F" stroke-width="3"/>
+    <text x="393" y="187" font-size="28" text-anchor="middle" font-weight="600">1</text>
+    <rect x="423" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="447" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="477" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="501" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="531" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="555" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="585" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="609" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="639" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="663" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <rect x="693" y="156" width="48" height="43" rx="6" fill="#E9F2F8" stroke="#9BB3C8" stroke-width="2"/>
+    <text x="717" y="187" font-size="28" text-anchor="middle" font-weight="400">0</text>
+    <line x1="18" y1="147" x2="880" y2="147" stroke="#526B82" stroke-width="2"/>
+  </g>
+</svg>
