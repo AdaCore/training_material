@@ -32,4 +32,7 @@ Hardware Abstraction
 .. container:: PRELUDE END
 
 .. include:: 570_hardware_abstraction/01_introduction.rst
+.. include:: 570_hardware_abstraction/02_peripheral_access_crates.rst
+.. include:: 570_hardware_abstraction/03_hardware_abstraction_layers.rst
+.. include:: 570_hardware_abstraction/04_portable_drivers.rst
 .. include:: 570_hardware_abstraction/99_summary.rst

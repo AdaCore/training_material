@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">Following a button read</title>
+  <desc id="desc">Board integration supplies configured pin handles to the target-specific panel driver. The driver reads PA6 through HAL and PAC. A sampled register value and Boolean predicates return upward to the driver, which interprets high as pressed on this active-high board.</desc>
+  <defs>
+    <marker id="call" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#17345F"/></marker>
+    <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#147B8D"/></marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553" text-anchor="middle">
+    <rect x="35" y="8" width="700" height="64" rx="12" fill="#E8F4EA" stroke="#5E9F68" stroke-width="3"/>
+    <text x="385" y="35" font-size="29" font-weight="bold">Application / board integration</text>
+    <text x="385" y="62" font-size="25">Supplies configured pins</text>
+    <path d="M210 72 V101" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <text x="270" y="94" font-size="23" text-anchor="middle" fill="#1C3553">call</text>
+    <rect x="35" y="103" width="700" height="64" rx="12" fill="#E8F4EA" stroke="#5E9F68" stroke-width="3"/>
+    <text x="385" y="130" font-size="29" font-weight="bold">Target-specific panel driver</text>
+    <text x="385" y="157" font-size="25">refresh_target(): pressed = true</text>
+    <path d="M210 167 V196" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <text x="270" y="190" font-size="23" text-anchor="middle" fill="#1C3553">call</text>
+    <path d="M565 198 V169" stroke="#147B8D" stroke-width="4" fill="none" marker-end="url(#return)"/>
+    <text x="765" y="191" font-size="26" text-anchor="start" fill="#147B8D">high: true</text>
+    <rect x="35" y="198" width="700" height="64" rx="12" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="385" y="225" font-size="29" font-weight="bold">HAL</text>
+    <text x="385" y="252" font-size="25">Pa6Input::sample_high()</text>
+    <path d="M210 262 V291" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <text x="270" y="285" font-size="23" text-anchor="middle" fill="#1C3553">call</text>
+    <path d="M565 293 V264" stroke="#147B8D" stroke-width="4" fill="none" marker-end="url(#return)"/>
+    <text x="765" y="286" font-size="26" text-anchor="start" fill="#147B8D">bit 6: set</text>
+    <rect x="35" y="293" width="700" height="64" rx="12" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="385" y="320" font-size="29" font-weight="bold">PAC</text>
+    <text x="385" y="347" font-size="25">input().read() and pin6()</text>
+    <path d="M210 357 V386" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <text x="270" y="380" font-size="23" text-anchor="middle" fill="#1C3553">read</text>
+    <path d="M565 388 V359" stroke="#147B8D" stroke-width="4" fill="none" marker-end="url(#return)"/>
+    <text x="765" y="381" font-size="26" text-anchor="start" fill="#147B8D">IN: 0x40</text>
+    <rect x="35" y="388" width="700" height="64" rx="12" fill="#F8E8E4" stroke="#B54835" stroke-width="3"/>
+    <text x="385" y="415" font-size="29" font-weight="bold">Device registers</text>
+    <text x="385" y="442" font-size="25">IN at 0x4000_1000</text>
+  </g>
+</svg>

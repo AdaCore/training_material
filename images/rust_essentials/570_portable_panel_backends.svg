@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446" role="img" aria-labelledby="title desc">
+  <title id="title">Alternative pin implementations</title>
+  <desc id="desc">The application supplies configured pins and polarity to the portable panel driver. Its trait bounds describe the required operations, not an executable intermediate layer. The concrete types determine an alternative at compile time. The hardware implementation uses HAL, PAC and registers; the simulation uses ordinary fields.</desc>
+  <defs>
+    <marker id="call" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#17345F"/></marker>
+    <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#147B8D"/></marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" fill="#1C3553" text-anchor="middle">
+    <rect x="180" y="6" width="640" height="62" rx="12" fill="#E8F4EA" stroke="#5E9F68" stroke-width="3"/>
+    <text x="500" y="33" font-size="29" font-weight="bold">Application / board integration</text>
+    <text x="500" y="60" font-size="25">Supplies configured pins and polarity</text>
+    <path d="M500 68 V93" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <text x="560" y="89" font-size="29" text-anchor="middle" fill="#1C3553">call</text>
+    <rect x="180" y="95" width="640" height="62" rx="12" fill="#E8F4EA" stroke="#5E9F68" stroke-width="3"/>
+    <text x="500" y="122" font-size="29" font-weight="bold">Portable panel driver: refresh()</text>
+    <text x="500" y="149" font-size="25">Trait bounds: InputPin + OutputPin</text>
+    <path d="M320 157 L235 193" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <path d="M680 157 L765 193" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <text x="500" y="184" font-size="29" text-anchor="middle" fill="#1C3553">Alternative pin types</text>
+    <rect x="15" y="195" width="440" height="62" rx="12" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="235" y="222" font-size="29" font-weight="bold">HAL</text>
+    <text x="235" y="249" font-size="25">Pa6Input / Pa5Output</text>
+    <rect x="545" y="195" width="440" height="62" rx="12" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="765" y="222" font-size="29" font-weight="bold">Simulation</text>
+    <text x="765" y="249" font-size="25">SimButton / SimLed</text>
+    <path d="M235 257 V282" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <rect x="15" y="284" width="440" height="62" rx="12" fill="#D7E8F2" stroke="#17345F" stroke-width="3"/>
+    <text x="235" y="311" font-size="29" font-weight="bold">PAC</text>
+    <text x="235" y="338" font-size="25">Named register access</text>
+    <path d="M235 346 V371" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <rect x="15" y="373" width="440" height="62" rx="12" fill="#F8E8E4" stroke="#B54835" stroke-width="3"/>
+    <text x="235" y="400" font-size="29" font-weight="bold">Device registers</text>
+    <text x="235" y="427" font-size="25">IN and OUT</text>
+    <path d="M765 257 V371" stroke="#17345F" stroke-width="4" fill="none" marker-end="url(#call)"/>
+    <rect x="545" y="373" width="440" height="62" rx="12" fill="#E9F2F8" stroke="#17345F" stroke-width="3"/>
+    <text x="765" y="400" font-size="29" font-weight="bold">Ordinary fields</text>
+    <text x="765" y="427" font-size="25">No register access</text>
+  </g>
+</svg>
