@@ -19,15 +19,15 @@ Available IDEs Supporting SPARK
 
    - If you are already using VS Code
 
--------------------------------------
-Basic **GNAT Studio** Look and Feel
--------------------------------------
+---------------------------------
+Basic GNAT Studio Look and Feel
+---------------------------------
 
 .. image:: spark_essentials/spark_with_gnatstudio.png
 
----------------------------------
-**GNATprove** "SPARK" Main Menu
----------------------------------
+-----------------------------
+GNATprove "SPARK" Main Menu
+-----------------------------
 
 .. image:: spark_menu-explanations.png
 
@@ -46,7 +46,7 @@ Source Code Contextual Menu
 
 .. container:: speakernote
 
-   Prove Line - The current line **under the cursor** when the contextual menu was invoked.
+   Prove Line - The current line **under the cursor** when the contextual menu was invoked
 
 ----------------------------
 "Basic" Proof Dialog Panel
@@ -54,9 +54,9 @@ Source Code Contextual Menu
 
 .. image:: spark_essentials/prove_dialog-basic.png
 
----------------------------------------------
-Example Analysis Results in **GNAT Studio**
----------------------------------------------
+-----------------------------------------
+Example Analysis Results in GNAT Studio
+-----------------------------------------
 
 .. image:: spark_essentials/gnatprove-output-ide.png
 
@@ -77,7 +77,7 @@ Preference for Selecting Profile
 
        - Prover timeout (seconds)
        - Prover steps (effort)
-       - Etc.
+       - Etc
 
  .. container:: column
 

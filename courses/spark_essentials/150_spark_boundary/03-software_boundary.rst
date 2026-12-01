@@ -37,7 +37,7 @@ Sections With "SPARK_Mode"
 
 |
 
-* Packages can have between 1 and 4 sections:
+* Packages can have between 1 and 4 sections
 
   - package spec visible and private sections, package body declarations and
     statements
@@ -320,14 +320,14 @@ Integrating With Main Procedure Not in Ada
 Modeling an API
 -----------------
 
-* API may be modelled in SPARK
+* API may be modeled in SPARK
 
   - Implementation may be in Ada, C, Rust...
   - Implementation may be in the Operating System
 
 |
 
-* Relevant global data should be modelled
+* Relevant global data should be modeled
 
   - As abstract states when not accessed concurrently
   - As external states when accessed concurrently
@@ -346,10 +346,10 @@ Modeling an API
 Modeling an API - Example
 ---------------------------
 
-* Standard unit :ada:`Ada.Text_IO` is modelled in SPARK
+**Standard unit** :ada:`Ada.Text_IO` **is modeled in SPARK**
 
   - Subprograms can be called in SPARK code
-  - File system is not precisely modelled
+  - File system is not precisely modeled
 
 .. code:: ada
 

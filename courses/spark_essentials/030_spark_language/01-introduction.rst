@@ -8,10 +8,10 @@ Design Goals for SPARK
 
 * Same goals as any formal verification process: deep, sound, precise, fast, modular, constructive
 
-* Combine tool automation and user interaction
+* Combine tool automation and programmer interaction
 
   - Automate as much as possible
-  - Rely on the user to provide essential code annotations
+  - Rely on the programmer to provide essential code annotations
 
 * Combine execution and proof of specifications
 * Support the largest possible subset of Ada 2022
@@ -21,7 +21,7 @@ Excluding Ambiguity
 ---------------------
 
 * Soundness requires that program semantics are **clear**
-* Easiest way is to avoid **language** ambiguities:
+* Easiest way is to avoid **language** ambiguities
 
   - No :dfn:`erroneous behavior` from Ada Reference Manual
 
@@ -50,7 +50,7 @@ SPARK Reference Manual
 * Builds on the Ada Reference Manual
 
   - Follows the **same section numbering**
-  - Has similar subsections:
+  - Has similar subsections
 
     + **Syntax**
     + **Name Resolution Rules**
@@ -60,5 +60,7 @@ SPARK Reference Manual
     + **Verification Rules** *(specific to SPARK RM)*
     + **Examples**
 
-:url:`https://docs.adacore.com/live/wave/spark2014/html/spark2014_rm/packages.html`
+`Click here for the SPARK Reference Manual <https://docs.adacore.com/live/wave/spark2014/html/spark2014_rm/index.html>`_
+
+
 

@@ -8,13 +8,15 @@ Categories of Types in Ada
 
 .. image:: types_tree_complete.svg
 
+**Complete Ada type tree**
+
 ------------------------------
 Categories of Types in SPARK
 ------------------------------
 
 .. image:: spark_essentials/types_tree_spark.svg
 
-SPARK supports all the types in Ada, with some restrictions
+**SPARK supports all the types in Ada, with some restrictions**
 
 ---------------------
 Assertions in SPARK
@@ -63,7 +65,7 @@ Excluded Ada Features
 
 .. container:: speakernote
 
-   And that's it! SPARK supports most features in Ada today.
+   And that's it! SPARK supports most features in Ada today
 
 ----------------------
 Support for Generics
@@ -73,14 +75,14 @@ Support for Generics
 
 |
 
-* Analysis of generics themselves would require:
+* Analysis of generics themselves would require
 
   - Extending the SPARK language with new specifications
 
     + To name objects manipulated through calls to formal parameters
     + To add dependency contracts to formal subprogram parameters
 
-  - More efforts from users to annotate programs
+  - More effort from programmers to annotate programs
 
 |
 

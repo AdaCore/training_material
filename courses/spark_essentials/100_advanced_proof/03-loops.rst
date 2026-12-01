@@ -6,7 +6,7 @@ Loops
 Unrolling Loops
 -----------------
 
-* :toolname:`GNATprove` can unroll loops when:
+* :toolname:`GNATprove` can unroll loops when
 
   - Loop is of the form :ada:`for J in A .. B loop`
   - Number of iterations is less than 20
@@ -71,7 +71,7 @@ Loop Invariants
 Loop Invariants in Proof
 --------------------------
 
-* The loop invariant acts as a cut point for the SP calculus
+**The loop invariant acts as a cut point for the SP calculus**
 
   - Establish it at the beginning of the loop
   - Check that it is preserved by one iteration
@@ -83,7 +83,7 @@ Loop Invariants in Proof
 Placement of Loop Invariants
 ------------------------------
 
-* Proof reasons around the *virtual loop*
+**Proof reasons around the** *virtual loop*
 
   - Starting from the loop invariant
   - Ending at the loop invariant
@@ -244,8 +244,8 @@ Loop Frame Condition (2/2)
 .. container:: speakernote
 
    We don't use "(for all K in J+1 .. T'Last =>" here, as that could
-   lead to an index overflow.
-   Hence the use of an if-expression.
+   lead to an index overflow
+   Hence the use of an if-expression
 
 ---------------------------
 Classical Loop Invariants

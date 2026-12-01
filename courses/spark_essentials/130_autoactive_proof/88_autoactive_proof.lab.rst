@@ -3,7 +3,7 @@ Lab
 =====
 
 -----------------------
-Auto-active Proof Lab
+Auto-Active Proof Lab
 -----------------------
 
 - Find the :filename:`autoactive_proof` directory in  the delivered :filename:`labs` folder
@@ -19,7 +19,7 @@ Auto-active Proof Lab
 
 .. note::
 
-   For Linux users, the install location for SPARK varies greatly, so instead there is
+   On Linux, the install location for SPARK varies greatly, so instead there is
    a shell script :filename:`gpr_project_path.sh` which gives you directions
 
 - From the command-line, run :command:`gnatstudio -P default.gpr`
@@ -110,7 +110,7 @@ Intermission - Permutations
 - This code is correct - an array is sorted if all elements are less than or
   equal to the next element
 
-   - So the function will return True for all of these arrays:
+   - So the function will return True for all of these arrays
      ``[1, 2, 3]``, ``[1, 1, 1]``, ``[1, 1, 3]``, ``[123, 231, 312]``
 
 - For **proof**, when we sort an array, we need to know the contents of the array

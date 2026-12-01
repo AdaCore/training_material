@@ -2,12 +2,12 @@
 SPARK Analysis Tools
 ======================
 
--------------------------------------
-**GNATprove** - A Command Line Tool
--------------------------------------
+---------------------------------
+GNATprove - A Command Line Tool
+---------------------------------
 
 * Invocation syntax: :command:`gnatprove -P prj-file [switches]`
-* If project file not given, like :toolname:`GPRbuild`:
+* If project file not given, like :toolname:`GPRbuild`
 
   - Takes the project file in the **current directory** if present
   - Otherwise generates a basic project file
@@ -26,11 +26,11 @@ SPARK Analysis Tools
     + Prover selection with :command:`--prover=`
     + Prover control with :command:`--timeout= --steps= --memlimit=`
 
-------------------------------------
-**GNATprove** - Project File Usage
-------------------------------------
+--------------------------------
+GNATprove - Project File Usage
+--------------------------------
 
-* Tool package :code:`Prove` corresponds to :toolname:`GNATprove`
+**Tool package** :code:`Prove` **corresponds to** :toolname:`GNATprove`
 
   - Use attribute :code:`Proof_Switches` to apply tool-defined switches
 
@@ -96,9 +96,9 @@ Adapting the Project File for Analysis
 
      gnatprove -P my_project -XMODE=Analyze
 
-----------------------------
-Structure of **GNATprove**
-----------------------------
+------------------------
+Structure of GNATprove
+------------------------
 
 |
 
@@ -107,7 +107,7 @@ Structure of **GNATprove**
 .. container:: speakernote
 
    Image comes from Appendix of SPARK User's Guide on "SPARK Architecture,
-   Quality Assurance and Maturity".
+   Quality Assurance and Maturity"
 
 -------------------
 Legality Checking
@@ -119,9 +119,11 @@ Legality Checking
 
   - Need to fix to go beyond this step
 
-  - Ex: :command:`<expr> cannot depend on variable input <var>`
+  .. code:: error
 
-  - May include fix:
+    <expr> cannot depend on variable input <var>
+
+  - May include fix
 
     .. code:: error
       :font-size: tiny
@@ -130,7 +132,7 @@ Legality Checking
 
     *apply the suggested fix*
 
-  - May include *explain code*:
+  - May include *explain code*
 
     .. code:: error
 
@@ -154,7 +156,7 @@ Flow Analysis
 
   - Notion of dependency contracts summarize effects of call
 
-* Outputs messages:
+* Outputs messages
 
   - Error messages need to be fixed
   - Check messages need to be reviewed, and either fixed or justified
@@ -173,7 +175,7 @@ Proof
 
   - Notion of functional contracts summarize effects of call
 
-* Outputs messages:
+* Outputs messages
 
   - Check messages need to be reviewed, and either fixed or justified
   - Warnings can be inspected and silenced
@@ -182,7 +184,7 @@ Proof
 Categories of Messages
 ------------------------
 
-* :dfn:`Error messages` start with :command:`error:`
+* :dfn:`Error messages` start with :error:`error:`
 
   - :toolname:`GNATprove` aborts analysis and exits with error status
 
@@ -203,15 +205,15 @@ Categories of Messages
   - Report proved checks with switch :command:`--report=all`
   - Report information about analysis with switch :command:`--info`
 
---------------------------------
-**GNATprove** Output for Users
---------------------------------
+----------------------------------
+GNATprove Output for Programmers
+----------------------------------
 
 .. image:: gnatprove-output-options.png
 
------------------------------------------
-Analysis Summary File **gnatprove.out**
------------------------------------------
+---------------------------------------------
+Analysis Summary File "gnatprove.out" (1/2)
+---------------------------------------------
 
 * Located in :filename:`gnatprove/` under project object dir
 * An overview of results for all checks in project
@@ -241,6 +243,12 @@ Analysis Summary File **gnatprove.out**
   ----------------------------------------------------------------------------------------------------
   Total                            61    32 (52%)                      24 (39%)      1 (2%)     4 (7%)
 
+---------------------------------------------
+Analysis Summary File "gnatprove.out" (2/2)
+---------------------------------------------
+
+.. code:: output
+  :font-size: tiny
 
   max steps used for successful proof: 2
 
@@ -256,13 +264,12 @@ Analysis Summary File **gnatprove.out**
 
   Analyzed 2 units
   in unit basics, 12 subprograms and packages out of 12 analyzed
-    Basics at basics.ads:1 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-    Basics.Swap_Global_Rec at basics.ads:28 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-    Basics.Swap_Global_Table at basics.ads:33 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-    Basics.Swap_Rec_Parameter at basics.ads:18 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-    Basics.Swap_Table_Parameter at basics.ads:23 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and not proved, 0 checks out of 2 proved
-     Justified check messages:
-      basics.adb:18:16: justified that formal parameters "X" and "Y" might be aliased (SPARK RM 6.4.2) (marked as: false positive, reason: "I /= J so T(I) and T(J) cannot alias")
+    Basics at basics.ads:1 flow analyzed
+      (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+    Basics.Swap_Global_Rec at basics.ads:28 flow analyzed
+      (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+    ...
   in unit math, 11 subprograms and packages out of 29 analyzed
-    Math at math.ads:1 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
-    Math.Add at math.ads:12 flow analyzed (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (1 checks)
+    Math at math.ads:1 flow analyzed
+      (0 errors, 0 checks, 0 warnings and 0 pragma Assume statements) and proved (0 checks)
+    ...

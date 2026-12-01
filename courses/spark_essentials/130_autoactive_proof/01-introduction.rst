@@ -8,7 +8,7 @@ Not All Proofs Are Easy
 
 * correct spec + correct code |rightarrow| proof?
 
-* We saw already limitations of automatic provers:
+* We saw already limitations of automatic provers
 
   - Arithmetic - non-linear and mixed arithmetic
   - Quantifiers - existential quantifiers and induction
@@ -59,5 +59,5 @@ The Proof Cycle
 
 .. container:: speakernote
 
-   For SPARK (or other verification systems users) the basic process is the same, but details vary
+   For SPARK (or other verification systems), the basic process is the same, but details vary
 
