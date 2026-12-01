@@ -48,13 +48,13 @@ Character Transformation
   .. code:: Ada
     :font-size: footnotesize
 
-     function To_Character (Item       : Wide_Character;
-                            Substitute : Character := ' ')
-                            return Character;
-     function To_String (Item       : Wide_String;
-                         Substitute : Character := ' ')
-                         return String;
-     function To_Wide_Character (Item : Character)
-                                 return Wide_Character;
-     function To_Wide_String (Item : String)
-                              return Wide_String;
+    function To_Character (Item       : Wide_Character;
+                           Substitute : Character := ' ')
+                           return Character;
+    function To_String (Item       : Wide_String;
+                        Substitute : Character := ' ')
+                        return String;
+    function To_Wide_Character (Item : Character)
+                                return Wide_Character;
+    function To_Wide_String (Item : String)
+                             return Wide_String;

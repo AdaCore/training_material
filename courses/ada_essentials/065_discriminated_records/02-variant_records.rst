@@ -195,7 +195,7 @@ Quiz
 
 .. code:: Ada
   :font-size: footnotesize
-  :number-lines: 2
+  :number-lines: 3
 
   type Coord_T is record
      X, Y : Float;
@@ -212,7 +212,7 @@ Quiz
      end case;
   end record;
 
-  A_Circle : Shape_T       := (Circle, (1.0, 2.0), (3.0, 4.0));
+  A_Circle : Shape_T        := (Circle, (1.0, 2.0), (3.0, 4.0));
   A_Line   : Shape_T (Line) := (Circle, (1.0, 2.0), (3.0, 4.0));
 
 .. container:: latex_environment small
@@ -226,14 +226,8 @@ Quiz
 
 .. container:: animate
 
-  .. container:: latex_environment footnotesize
+  Multiple problems with this code
 
-   * If you fix the compilation error (by changing the name of one of the :ada:`End_Point` components), then
-
-      * You would get a warning on line 20 (because :ada:`A_Line` is constrained to be a :ada:`Line`
-
-         ``incorrect value for discriminant "Kind"``
-
-      * If you then ran the executable, you would get an exception 
-
-         ``CONSTRAINT_ERROR : test.adb:20 discriminant check failed``
+  * Compile error on line 14 for duplicate :ada:`End_Point` components
+  * **If** that is fixed, compile warning on line 19 because discriminants do not match
+  * Then run-time error on line 19
