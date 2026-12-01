@@ -29,13 +29,13 @@ Data Dependencies of a Package
       Initializes    => The_Stack
    is
       -- Flow analysis verifies that Top and Content are
-      -- initialized at package elaboration.
+      -- initialized at package elaboration
 
 --------------------------------
 Flow Dependencies of a Package
 --------------------------------
 
-* Initialization of package state can depend on other packages
+**Initialization of package state can depend on other packages**
 
   - This dependency needs to be specified in aspect :ada:`Initializes`
   - If no such aspect, :toolname:`GNATprove` also generates these dependencies
@@ -49,6 +49,6 @@ Flow Dependencies of a Package
       V1 : Integer := 0;
       V2 : Integer := External_Variable;
    end P;
-   -- The association for V1 is omitted, it does not
-   -- depend on any external state.
+   -- The association for V1 is omitted, it does
+   -- not depend on any external state
 

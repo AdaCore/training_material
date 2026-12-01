@@ -6,7 +6,7 @@ Additional States
 Nested Packages
 -----------------
 
-* State of package :ada:`P` includes state of nested packages :ada:`N`
+**State of package** :ada:`P` **includes state of nested packages** :ada:`N`
 
   - :ada:`N` may have visible state (variables in the public section, abstract states)
 
@@ -66,7 +66,7 @@ Child Packages
                                  P.Priv.Var, ...
 
 -------------------------------
-Constants with Variable Input
+Constants With Variable Input
 -------------------------------
 
 * Constants are not part of the package state usually

@@ -3,7 +3,7 @@ SPARK Libraries
 =================
 
 ------------------------------
-Pointers with Aliasing (1/2)
+Pointers With Aliasing (1/2)
 ------------------------------
 
 * SPARK Library defines two generics
@@ -18,13 +18,13 @@ Pointers with Aliasing (1/2)
 
   - Type :ada:`Pointer` is private
 
-    + User code can copy such pointers freely
+    + Programmer code can copy such pointers freely
     + Ownership policy does not apply
 
   - All accesses through API check validity of pointer
 
 ------------------------------
-Pointers with Aliasing (2/2)
+Pointers With Aliasing (2/2)
 ------------------------------
 
 * Shared API to create, free, access pointers

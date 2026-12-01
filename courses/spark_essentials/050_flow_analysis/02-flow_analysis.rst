@@ -7,9 +7,9 @@ Uncontrolled Data Visibility Problem
 --------------------------------------
 
 .. image:: subprograms_accessing_global.svg
+  :width: 75%
 
-* Effects of changes are **potentially pervasive** so one must understand
-  everything before changing anything
+*Effects of changes are* **potentially pervasive** *so one must understand everything before changing anything*
 
 ---------------------------
 Data Dependency Contracts
@@ -70,11 +70,11 @@ written, or object written only on some paths, or both
  .. list-table::
    :header-rows: 1
 
-  * - Initial Read
+  * - **Initial Read**
 
-    - Partial Write
-    - Full Write
-    - Parameter Mode
+    - **Partial Write**
+    - **Full Write**
+    - **Parameter Mode**
 
   * - |checkmark|
 
@@ -183,7 +183,7 @@ Generation of Data Dependency Contracts
     + Because it is not known if the initial value is read
     + Because it is not known if the object is fully written on all paths
 
-  - Precision can be recovered by adding a user contract
+  - Precision can be recovered by adding a programmer contract
 
 --------------
 Bronze Level

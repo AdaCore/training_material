@@ -68,7 +68,7 @@ Limitations of Automatic Provers - Quantifiers
 Limitations of Automatic Provers - Proof Context
 --------------------------------------------------
 
-* Proof context for a check in a subprogram :ada:`S` is:
+* Proof context for a check in a subprogram :ada:`S` is
 
   - The contracts of all subprograms called by :ada:`S`
   - The body of :ada:`S` prior to the check
@@ -106,7 +106,7 @@ Cost/Benefit Analysis
    - Annotations typically much larger than code (:math:`\times` 10)
 
 ---------------------------
-Dealing with False Alarms
+Dealing With False Alarms
 ---------------------------
 
 * Check messages can be justified with pragma :ada:`Annotate`

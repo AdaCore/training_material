@@ -1,5 +1,5 @@
 ==========================
-Dealing with Hard Proofs
+Dealing With Hard Proofs
 ==========================
 
 ----------------------------
@@ -64,16 +64,16 @@ Triggering Provers
   - Disable such inlining with an explicit :ada:`Post => True`
 
 -----------------------
-Dealing with Equality
+Dealing With Equality
 -----------------------
 
 * Equality in SPARK :math:`\neq` logical equality
 
-* Equality in SPARK on type :ada:`T` is:
+* Equality in SPARK on type :ada:`T` is
 
-  - The user-defined primitive equality if present
+  - The programmer-defined primitive equality if present
 
-  - The predefined equality otherwise, based on the equality of components:
+  - The predefined equality otherwise, based on the equality of components
 
     - Using the primitive equality on record subcomponents
 
@@ -90,7 +90,7 @@ Dealing with Equality
     - :toolname:`GNATprove` checks that this is sound
 
 ------------------------
-Computing with Provers
+Computing With Provers
 ------------------------
 
 * Provers not a good fit for computing values
