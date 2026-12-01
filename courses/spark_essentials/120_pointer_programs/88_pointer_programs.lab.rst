@@ -39,7 +39,7 @@ Swapping Pointers (1/2)
 .. container:: animate 2-
 
   .. code:: error
-    :font-size: scriptsize
+    :font-size: tiny
 
     pointers.ads:11:14: error: return from "Swap_Ptr" with moved value for "X"
     pointers.adb:16:1: error: object was moved at pointers.adb:16 [E0010]
