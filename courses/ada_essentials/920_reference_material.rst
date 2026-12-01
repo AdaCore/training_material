@@ -113,9 +113,9 @@ Need More Help?
 
    - Find out your customer number #XXXX
 
-* Open a "Case" via the GNATtracker web interface and/or email
+* Open a "Case" via the GNAT Tracker web interface and/or email
 
-   - GNATtracker
+   - GNAT Tracker
 
       * Select "Create A New Case" from the main landing page
 
