@@ -6,7 +6,15 @@ Variant Records
 Discriminated Record Types
 ----------------------------
 
-* A :dfn:`discriminated record` uses a special field (:dfn:`discriminant`) to specify information about the record
+**A** :dfn:`discriminated record` **uses a special field (**:dfn:`discriminant`**) to specify characteristics of the record**
+
+  * Can determine component bounds or select which components are present
+  * Used syntactically like a component
+
+    * ...but follows special rules
+
+  * Must be of a discrete or access type
+  * All objects remain the same record type, regardless of discriminant value
 
   .. code:: ada
     :font-size: footnotesize
@@ -15,25 +23,13 @@ Discriminated Record Types
        Text : String (1..Discriminant);
     end record;
 
-  * All objects of :ada:`Discriminated_Record` are of the same type
-
-    * Regardless of the value of :ada:`Discriminant`
-
-* Discriminant is used syntactically like a component
-
-  *  ...semantically has special rules and not *just* another component
-
-* Discriminant must be either a discrete type or :ada:`access`
-
-* Aggregate assignment is allowed
-
 ----------------------
 Variant Record Types
 ----------------------
 
-* A :dfn:`variant record` is a special case of discriminated record
+* Special case of discriminated records
 
-* Discriminant can be used to specify the :dfn:`variant part`
+* Discriminant shall be used to specify the :dfn:`variant part`
 
   * :ada:`case` block controls visibility of components
 
@@ -126,22 +122,22 @@ Constrained Record Use Case
     Pat.Pubs := 3;
 
   .. code:: error
-      :font-size: footnotesize
+    :font-size: footnotesize
 
-      warning: Constraint_Error will be raised at run time
+    warning: Constraint_Error will be raised at run time
 
-  * Compiler knows :ada:`Pubs` is not visible
+* Compiler knows :ada:`Pubs` is not visible
 
   .. code:: Ada
 
     Do_Something (Pat);
 
   .. code:: error
-      :font-size: footnotesize
+    :font-size: footnotesize
 
-      raised CONSTRAINT_ERROR : discriminant check failed
+    raised CONSTRAINT_ERROR : discriminant check failed
 
-  * Only at runtime is the discriminant for :ada:`Param` known
+  * Only at run-time is the discriminant for :ada:`Param` known
 
   * :ada:`Pat := Sam;` would be a compiler warning because the constraints do not match
 
