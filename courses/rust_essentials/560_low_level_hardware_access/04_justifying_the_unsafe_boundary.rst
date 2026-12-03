@@ -70,9 +70,9 @@ From Compilation to Target Validation
 
   Never execute this example using the fictional addresses
 
-------------------------------------------
+--------------------------------------------
 Responsibilities of Direct Register Access
-------------------------------------------
+--------------------------------------------
 
 **Direct access requires hardware-specific reasoning**
 

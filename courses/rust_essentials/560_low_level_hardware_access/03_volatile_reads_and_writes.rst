@@ -2,9 +2,9 @@
 Volatile Reads and Writes
 ===========================
 
----------------------------------
+-----------------------------------
 Why Ordinary Access Is Not Enough
----------------------------------
+-----------------------------------
 
 **Hardware can observe accesses independently of Rust values**
 
@@ -24,9 +24,9 @@ Why Ordinary Access Is Not Enough
 
   Even an unused read or repeated write may matter to a device
 
--------------------------------
+---------------------------------
 What Volatile Access Guarantees
--------------------------------
+---------------------------------
 
 **Volatile operations are externally observable events**
 
@@ -49,9 +49,9 @@ What Volatile Access Guarantees
 
   Our target assumes one 32-bit transfer per volatile access
 
-----------------------------------------
+------------------------------------------
 Volatile Access Outside Rust Allocations
-----------------------------------------
+------------------------------------------
 
 **Volatile APIs support two distinct kinds of access**
 
@@ -75,9 +75,9 @@ Volatile Access Outside Rust Allocations
 
   Our external-access example assumes no hardware faults
 
--------------------------------
+---------------------------------
 Reading the Same Register Twice
--------------------------------
+---------------------------------
 
 **Two reads of IN can return different pin levels**
 
@@ -171,9 +171,9 @@ Updating Only the LED
 
   OUT can be read without side effects in this example
 
---------------------------------------
+----------------------------------------
 When Is Read-Modify-Write Appropriate?
---------------------------------------
+----------------------------------------
 
 **Read/write permission alone does not justify RMW**
 
@@ -252,9 +252,9 @@ Write the Output Latch
 * PA5 drives the requested LED level
 * This completes one call to :rust:`refresh_panel()`
 
--------------------------
+---------------------------
 One Complete Panel Update
--------------------------
+---------------------------
 
 **Complete body of** :rust:`refresh_panel()` **under the same contract**
 
@@ -272,9 +272,9 @@ One Complete Panel Update
   // SAFETY: OUT write justified as before
   unsafe { write_volatile(output, next) };
 
-----------------------
+------------------------
 Repeated Panel Updates
-----------------------
+------------------------
 
 **Sample the button repeatedly after board setup**
 

@@ -2,9 +2,9 @@
 From a Register Map to an Access
 ==================================
 
--------------------
+---------------------
 GPIO Pins and Ports
--------------------
+---------------------
 
 **GPIO stands for general-purpose input/output**
 
@@ -17,9 +17,9 @@ GPIO Pins and Ports
 
 * **Port:** group of GPIO pins
 
--------------------
+---------------------
 Front Panel Example
--------------------
+---------------------
 
 **Fictional board goal: update the LED from each button sample**
 
@@ -197,9 +197,9 @@ Selecting Bits With Masks
 
 * Masks use :rust:`u32`, matching the register width
 
-----------------------
+------------------------
 Testing the Button Bit
-----------------------
+------------------------
 
 **Only bit 6 determines whether the button is pressed**
 
@@ -214,9 +214,9 @@ Testing the Button Bit
 
   Only the eight low bits of each :rust:`u32` value are shown
 
----------------------------
+-----------------------------
 From Address to Raw Pointer
----------------------------
+-----------------------------
 
 **Raw pointers hold register addresses without creating references**
 
