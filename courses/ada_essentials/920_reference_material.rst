@@ -113,7 +113,7 @@ Need More Help?
 
    - Find out your customer number #XXXX
 
-* Open a "Case" via the GNAT Tracker web interface and/or email
+* Open a case via the GNAT Tracker web interface or by email
 
    - GNAT Tracker
 
