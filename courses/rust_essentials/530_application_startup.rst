@@ -32,7 +32,7 @@ Application Startup
 .. container:: PRELUDE END
 
 .. include:: 530_application_startup/01_introduction.rst
-.. include:: 530_application_startup/02_from_reset_to_application.rst
-.. include:: 530_application_startup/03_preparing_execution_environment.rst
-.. include:: 530_application_startup/04_declaring_application_entry_point.rst
+.. include:: 530_application_startup/02_rust_execution_contract.rst
+.. include:: 530_application_startup/03_application_entry_point.rst
+.. include:: 530_application_startup/04_verifying_startup.rst
 .. include:: 530_application_startup/99_summary.rst

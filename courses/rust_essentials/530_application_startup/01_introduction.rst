@@ -6,18 +6,22 @@ Introduction
 Topics Covered
 ----------------
 
-**What must be ready at entry, and who prepares it?**
+* **Rust Execution Contract**
 
-* **From Reset to Entry**
+  - Startup guarantees and static initialization
 
-  - Startup responsibilities and transfer of control
-
-* **Execution Environment**
-
-  - Stack setup and static data initialization
-
-  - Build-time and run-time responsibilities
+  - Consequences of violated guarantees
 
 * **Application Entry Point**
 
-  - Entry function, startup contract and verification
+  - Crate attributes and entry function contract
+
+  - Exported symbols and safety obligations
+
+  - Panic support and executable requirements
+
+* **Verifying Startup**
+
+  - Build-time and run-time checks
+
+  - Startup failure analysis
