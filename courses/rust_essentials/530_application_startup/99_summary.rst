@@ -6,24 +6,26 @@ Summary
 What We Covered
 -----------------
 
-* **From Reset to Entry**
+* **Rust Execution Contract**
 
-  - Startup prepares the execution environment before entry
+  - Rust relies on a valid stack and initialized static items
 
-* **Execution Environment**
-
-  - Compiler evaluates static initializers at compile time
-
-  - Linker establishes layout; startup prepares the stack
-
-  - In our example, startup copies ``.data`` and zero-fills ``.bss``
+  - Rust safety depends on these startup guarantees
 
 * **Application Entry Point**
 
-  - :rust:`#![no_std]` and :rust:`#![no_main]` serve different purposes
+  - :rust:`no_std` and :rust:`no_main` serve separate purposes
 
   - Match symbol, ABI and signature to the startup contract
 
-  - Verify symbol uniqueness in the linked program
+  - Ensure exported symbol uniqueness and panic support
 
-  - Verify startup state and control transfer on the target
+* **Verifying Startup**
+
+  - Compilation checks language and type rules
+
+  - Linking resolves required symbols
+
+  - Verify startup state on the target
+
+  - Successful linking does not guarantee correct execution
