@@ -160,10 +160,12 @@ Variant Record With Default Discriminant
      end case;
   end record;
 
-* A record *object* is :dfn:`unconstrained` if **both**
+* A record *variable* is :dfn:`unconstrained` if **both**
 
   * Discriminant has a *default value*
   * Object declaration does not specify a discriminant constraint
+  
+    * Directly or or through a named subtype
 
 --------------------------------------
 Unconstrained Variant Record Example
