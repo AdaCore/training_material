@@ -6,20 +6,21 @@ Summary
 What We Covered
 -----------------
 
-* **Run-Time Support**
+* **Runtime Responsibilities**
 
-  - Generated code, :rust:`core` and services have distinct roles
-  - Indexing enforces bounds even without :rust:`std`
-  - Output needs a destination supplied by the caller
+  - Compiler, library and platform provide distinct support
 
 * **Recoverable Errors and Panics**
 
   - Returned errors let the caller decide what to do
-  - Panics leave the normal return path
-  - :rust:`Result` alone does not rule out panics
+  - A :rust:`Result` signature does not rule out panics
 
-* **From Panic to Response**
+* **Panic Strategies and Handlers**
 
-  - Build strategy and handler response are distinct
-  - Panics do not automatically reset the system
-  - Neither stopping nor resetting alone guarantees a safe state
+  - Strategy and handler response are distinct
+  - Abort does not unwind abandoned stack frames
+
+* **Panic Diagnostics and Response**
+
+  - Diagnostic data and output have separate contracts
+  - No normal return does not guarantee a safe state

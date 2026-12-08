@@ -6,28 +6,18 @@ Introduction
 Topics Covered
 ----------------
 
-* **Run-Time Support**
+* **Runtime Responsibilities**
 
-  - Identify generated support, library APIs and services
+  - Distinguish language, library and platform responsibilities
 
 * **Recoverable Errors and Panics**
 
   - Choose and trace error-return and panic paths
 
-* **From Panic to Response**
+* **Panic Strategies and Handlers**
 
-  - Relate build strategy, handler and system requirements
+  - Relate build strategy, handler and cleanup
 
------------------------
-Execution Environment
------------------------
+* **Panic Diagnostics and Response**
 
-**Assume the platform has prepared application execution**
-
-* Stack is ready for function calls
-* Static data has been initialized
-* Platform calls :rust:`application_entry()` to start application code
-* **Bare metal:** no operating system supplies services
-* Examples use fixed-size storage and no external crates
-* What support can application code rely on?
-* What happens if it panics?
+  - Reason about diagnostics and response guarantees
