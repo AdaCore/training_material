@@ -8,7 +8,7 @@ Discriminated Record Types
 
 **A** :dfn:`discriminated record` **uses a special field (**:dfn:`discriminant`**) to specify characteristics of the record**
 
-  * Can determine component bounds or select which components are present
+  * Can determine component bounds or which components are selected
   * Used syntactically like a component
 
     * ...but follows special rules
@@ -28,11 +28,9 @@ Variant Record Types
 ----------------------
 
 * Special case of discriminated records
-
-* Discriminant shall be used to specify the :dfn:`variant part`
+* Discriminant must be used to specify the :dfn:`variant part`
 
   * :ada:`case` block controls visibility of components
-
   * Must be a discrete type
 
 * Components listed will only be visible if choice matches discriminant
@@ -62,6 +60,19 @@ Variant Record Types
     * Only **one** per record
     * Can have nested case blocks
 
+-----------------------
+Constraining a Record
+-----------------------
+
+* A record object with *fixed* discriminant values is :dfn:`constrained`
+
+  * Discriminant can be fixed explicitly in an object declaration
+  * Discriminant is fixed by initial value assignement
+
+    * if discriminant has no default value
+
+* Discriminant governing a variant part determines which variant is selected
+
 ----------------------------
 Constrained Variant Record
 ----------------------------
@@ -85,11 +96,8 @@ Constrained Variant Record
   Pat : Person (Student);
   Sam : Person := (Faculty, 33, 5);
 
-
-* A :dfn:`constrained` record object has *fixed* discriminant values
-
-  * :ada:`Pat` is constrained in its declaration by :ada:`Person (Student)`
-  * :ada:`Sam` is constrained by its initialization :ada:`(Faculty, 33, 5)`
+* :ada:`Pat` is constrained in its declaration by :ada:`Person (Student)`
+* :ada:`Sam` is constrained by its initialization :ada:`(Faculty, 33, 5)`
 
     * :ada:`Person` has no default discriminant
 
@@ -106,14 +114,14 @@ Constrained Record Use Case
 
 * Compiler can detect some problems
 
-.. code:: Ada
-  :font-size: footnotesize
+  .. code:: Ada
+    :font-size: footnotesize
 
-  procedure Do_Something (Param : in out Person) is
-  begin
-    Param.Age := Param.Age + 1;
-    Param.Pubs := Param.Pubs + 1;
-  end Do_Something;
+    procedure Do_Something (Param : in out Person) is
+    begin
+      Param.Age := Param.Age + 1;
+      Param.Pubs := Param.Pubs + 1;
+    end Do_Something;
 
 * More often clashes are run-time errors
 
@@ -164,8 +172,8 @@ Variant Record With Default Discriminant
 
   * Discriminant has a *default value*
   * Object declaration does not specify a discriminant constraint
-  
-    * Directly or or through a named subtype
+
+    * Directly or through a named subtype
 
 --------------------------------------
 Unconstrained Variant Record Example
