@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="205" viewBox="0 0 1100 205" role="img" aria-labelledby="title desc">
+  <title id="title">Startup guarantees</title>
+  <desc id="desc">Provided target-specific bare-metal startup support transfers control to the application entry function. Before application entry, the stack must be usable with an aligned stack pointer, static storage must be initialized, and any processor state required by the target must be established.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#18A9C7"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#1C3553">
+    <rect x="12" y="4" width="398" height="68" rx="12" fill="#D7E8F2" stroke="#17345F" stroke-width="2.5"/>
+    <text x="211" y="30" font-size="26" font-weight="bold">Provided startup support</text>
+    <text x="211" y="57" font-size="25">Target-specific, bare-metal</text>
+    <path d="M410 44 H690" stroke="#18A9C7" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)" fill="none"/>
+    <text x="550" y="30" font-size="25" font-weight="bold">Transfers control</text>
+    <rect x="690" y="4" width="398" height="68" rx="12" fill="#D7E8F2" stroke="#17345F" stroke-width="2.5"/>
+    <text x="889" y="30" font-size="28" font-weight="bold">Application</text>
+    <text x="889" y="57" font-size="28" font-weight="bold">entry function</text>
+    <rect x="12" y="84" width="1076" height="116" rx="12" fill="#E8F4EA" stroke="#5E9F68" stroke-width="2.5"/>
+    <text x="550" y="112" font-size="27" font-weight="bold">Required state before application entry</text>
+    <path d="M32 122 H1068" stroke="#5E9F68" stroke-width="1.5"/>
+    <path d="M370 132 V189 M730 132 V189" stroke="#5E9F68" stroke-width="1.5"/>
+    <text x="191" y="154" font-size="27" font-weight="bold">Usable stack</text>
+    <text x="191" y="182" font-size="25">Aligned stack pointer</text>
+    <text x="550" y="154" font-size="27" font-weight="bold">Static storage</text>
+    <text x="550" y="182" font-size="25">Initialized</text>
+    <text x="909" y="154" font-size="27" font-weight="bold">Processor state</text>
+    <text x="909" y="182" font-size="25">As required by target</text>
+  </g>
+</svg>

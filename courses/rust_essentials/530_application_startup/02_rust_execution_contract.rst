@@ -6,27 +6,21 @@ Rust Execution Contract
 Startup Guarantees for Rust
 -----------------------------
 
-**Rust code relies on a prepared execution environment**
+**Code relies on a prepared execution environment**
 
-* Assume target-specific bare-metal startup support is provided
+.. image:: rust_essentials/530_startup_guarantees.svg
+   :width: 100%
+   :align: center
 
-  * It transfers control to the Rust application entry function
+* Requires stack setup before any use of the stack
 
-* Stack pointer must refer to a usable, aligned stack
+* Requires static initialization before any use of static values
 
-  * Setup must precede any code that needs the stack
-
-* Ensure Rust static storage is initialized before entry
-
-  * Any earlier use of static values requires initialization
-
-* Some targets require additional processor setup
-
-* Rely only on documented hardware and startup guarantees
+* Must rely only on documented hardware and startup guarantees
 
 .. warning::
 
-  Rust's compiler cannot verify the physical startup state
+  Compiler cannot verify the physical startup state
 
 -------------------------------
 Static Initialization in Rust
@@ -51,6 +45,8 @@ Static Initialization in Rust
 
 * Rust does not prescribe ``.data`` or ``.bss`` placement
 
+  * Startup must account for the actual linked memory layout
+
 --------------------------------------
 When Startup Guarantees Are Violated
 --------------------------------------
@@ -61,7 +57,7 @@ When Startup Guarantees Are Violated
 
   * 7 is valid for :rust:`u32` but is not the declared value
 
-  * Compiler may assume the declared value
+  * Compiler may optimize code based on the declared value
 
 * Assume the byte for :rust:`SELF_TEST` is 2
 
