@@ -13,9 +13,12 @@ The Company
 * Centered around helping developers build **safe, secure and reliable** software
 * Headquartered in New York and Paris
 
-   - Representatives in countries around the globe
+  * Representatives in countries around the globe
 
 * Roots in Open Source software movement
 
-   - Provide toolchains for Ada/SPARK, C/C++ and Rust
-   - Focus on safety-critical and mission-critical systems
+  * Provide toolchains and verification tools
+
+    * For Ada/SPARK, C/C++ and Rust
+
+  * Focus on safety-critical and mission-critical systems

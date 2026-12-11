@@ -3,10 +3,10 @@ What Is A Type?
 =================
 
 ---------------------
-Definiton of a Type
+Definition of a Type
 ---------------------
 
-* A :dfn:`type` classifies values and tells the compiler/interpreter
+* A :dfn:`type` classifies values and tells the compiler
 
    * What they mean
    * How to use them
@@ -21,7 +21,7 @@ Definiton of a Type
    * Rust: :rust:`u64`, :rust:`isize`
    * C: :cpp:`int`, :cpp:`char *`
    * Ada: :ada:`Integer`, :ada:`Boolean`
-   
+
 .. note::
 
    A **type** is a blueprint for data; a bicycle blueprint cannot be mistaken for a car blueprint

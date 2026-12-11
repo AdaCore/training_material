@@ -16,8 +16,6 @@ All compilers/run-times support these "core concepts" of Ada
 
 * Generic Units *(code templates)*
 
-* Language-Based Concurrency *(multi-tasking)*
-
 * Exceptions *(handling unexpected errors)*
 
 * Dynamic memory management
@@ -30,6 +28,10 @@ All compilers/run-times support these "core concepts" of Ada
 
 * Mixed-language applications
 
+.. note::
+
+  * Language-Based Concurrency is available on most run-times 
+
 ---------------------------
 Specialized Needs Annexes
 ---------------------------
@@ -39,10 +41,6 @@ In addition to the "core concepts", Ada compilers can also support
 * Real-Time Systems
 
    * Multi-tasking issues such as priority and timing
-
-* Distributed Systems
-
-   * Multiple partitions as part of a single Ada program
 
 * Numerics
 
