@@ -43,12 +43,12 @@ Startup Failure Analysis
   * - **Problem**
     - **Possible Consequence**
   * - *Missing entry symbol*
-    - Link failure when startup references it
+    - Link failure if referenced
   * - *Incompatible ABI*
     - Undefined behavior when called
   * - *Incorrect static initialization*
-    - Unexpected behavior or undefined behavior
+    - Unexpected or undefined behavior
   * - *Invalid stack setup*
-    - Memory corruption or failure to reach entry
+    - Memory corruption or entry not reached
 
 * A successful build alone cannot exclude run-time failures

@@ -140,14 +140,14 @@ From Entry Function to Executable
 
 * Add this handler if no dependency provides one
 
-.. code:: rust
+  .. code:: rust
 
-  #[panic_handler]
-  fn on_panic(_info: &core::panic::PanicInfo) -> ! {
-      loop {}
-  }
+    #[panic_handler]
+    fn on_panic(_info: &core::panic::PanicInfo) -> ! {
+        loop {}
+    }
 
-* Empty loop illustrates a possible panic response
+  * Empty loop illustrates a possible panic response
 
 * Supply target-specific startup and linker configuration
 
