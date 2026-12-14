@@ -19,7 +19,7 @@ PanicInfo Carries Diagnostic Data
   }
 
 * :rust:`location()` returns an :rust:`Option` with source location data
-* Handle both variants according to the return type
+* :rust:`source_line` returns :rust:`Some` with the line number or :rust:`None`
 * :rust:`message()` exposes the panic message for formatting
 
 ------------------------------
@@ -61,11 +61,13 @@ Diagnostics Must Not Prevent the Response
 From Panic Information to Diagnostics
 ---------------------------------------
 
-* Alternative handler using the earlier :rust:`source_line` helper
+**Alternative handler attempts diagnostics before looping**
 
-  - Best-effort :rust:`platform::try_report_panic` (body omitted)
+* Assume :rust:`source_line` is provided
+
   - Signature :rust:`fn(Option<u32>) -> core::fmt::Result`
   - Meets prior diagnostic contracts, even on failure
+  - Fits the deadline and delays no urgent action
 
 .. code:: rust
 
@@ -75,7 +77,6 @@ From Panic Information to Diagnostics
       loop {}
   }
 
-* Assume the service fits the deadline and delays no urgent action
 * If the service returns :rust:`Ok` or :rust:`Err`, the handler loops
 * Discarding the result guarantees neither completion nor timing
 

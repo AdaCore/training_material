@@ -43,18 +43,21 @@ Selecting the Panic Strategy
 Why Provide a Panic Handler?
 ------------------------------
 
-* **Crate configuration**
+* **Crate configuration with** :rust:`#![no_std]`
 
-  - :rust:`#![no_std]` selects the :rust:`core` prelude
-  - It disables automatic linking of :rust:`std` in that crate
-  - It does not forbid linking :rust:`std` or choose a panic strategy
+  - Selects the :rust:`core` prelude
+  - Disables automatic linking of :rust:`std` in that crate
+  - Does not forbid linking :rust:`std`
+  - Does not choose a panic strategy
 
 * **Final executable without** :rust:`std`
 
   - Needs exactly one panic handler, possibly from a dependency
   - Reusable libraries can leave this choice to the application
 
-* Handler examples assume abort and no linked :rust:`std`
+.. note::
+
+  Handler examples assume abort and no linked :rust:`std`
 
 -----------------------------
 Registering a Panic Handler
