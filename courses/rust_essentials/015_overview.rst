@@ -36,6 +36,6 @@ Overview
 
 .. container:: PRELUDE END
 
-.. include:: 015_overview/01_what_is_rust.rst
-.. include:: 015_overview/02_benefits_of_rust.rst
-.. include:: 015_overview/03_tooling.rst    
+.. include:: 015_overview/01-what_is_rust.rst
+.. include:: 015_overview/02-benefits_of_rust.rst
+.. include:: 015_overview/03-tooling.rst    

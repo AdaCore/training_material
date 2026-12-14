@@ -32,9 +32,9 @@ Generics
 
 .. container:: PRELUDE END
 
-.. include:: 100_generics/01_introduction.rst
-.. include:: 100_generics/02_generics.rst
-.. include:: 100_generics/03_constraints_and_properties.rst
-.. include:: 100_generics/04_generic_traits_and_constants.rst
+.. include:: 100_generics/01-introduction.rst
+.. include:: 100_generics/02-generics.rst
+.. include:: 100_generics/03-constraints_and_properties.rst
+.. include:: 100_generics/04-generic_traits_and_constants.rst
 .. include:: 100_generics/88-generics.lab.rst
-.. include:: 100_generics/99_summary.rst
+.. include:: 100_generics/99-summary.rst

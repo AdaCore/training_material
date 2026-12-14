@@ -32,13 +32,13 @@ Memory Management
 
 .. container:: PRELUDE END
 
-.. include:: 130_memory_management/00_introduction.rst
-.. include:: 130_memory_management/01_program_memory.rst
-.. include:: 130_memory_management/02_approaches.rst
-.. include:: 130_memory_management/03_ownership.rst
-.. include:: 130_memory_management/04_move_semantics.rst
-.. include:: 130_memory_management/05_clone.rst
-.. include:: 130_memory_management/06_copy_semantics.rst
-.. include:: 130_memory_management/07_drop.rst
+.. include:: 130_memory_management/01-introduction.rst
+.. include:: 130_memory_management/02-program_memory.rst
+.. include:: 130_memory_management/03-approaches.rst
+.. include:: 130_memory_management/04-ownership.rst
+.. include:: 130_memory_management/05-move_semantics.rst
+.. include:: 130_memory_management/06-clone.rst
+.. include:: 130_memory_management/07-copy_semantics.rst
+.. include:: 130_memory_management/08-drop.rst
 .. include:: 130_memory_management/88-memory_management.lab.rst
-.. include:: 130_memory_management/99_summary.rst
+.. include:: 130_memory_management/99-summary.rst

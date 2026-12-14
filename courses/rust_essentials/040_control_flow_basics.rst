@@ -32,13 +32,13 @@ Control Flow Basics
 
 .. container:: PRELUDE END
 
-.. include:: 040_control_flow_basics/00_introduction.rst
-.. include:: 040_control_flow_basics/01_blocks.rst
-.. include:: 040_control_flow_basics/02_if_expressions.rst
-.. include:: 040_control_flow_basics/03_match_expressions.rst
-.. include:: 040_control_flow_basics/04_loops.rst
-.. include:: 040_control_flow_basics/05_break_and_continue.rst
-.. include:: 040_control_flow_basics/06_functions.rst
-.. include:: 040_control_flow_basics/07_macros.rst
+.. include:: 040_control_flow_basics/01-introduction.rst
+.. include:: 040_control_flow_basics/02-blocks.rst
+.. include:: 040_control_flow_basics/03-if_expressions.rst
+.. include:: 040_control_flow_basics/04-match_expressions.rst
+.. include:: 040_control_flow_basics/05-loops.rst
+.. include:: 040_control_flow_basics/06-break_and_continue.rst
+.. include:: 040_control_flow_basics/07-functions.rst
+.. include:: 040_control_flow_basics/08-macros.rst
 .. include:: 040_control_flow_basics/88-control_flow_basics.lab.rst
-.. include:: 040_control_flow_basics/99_summary.rst
+.. include:: 040_control_flow_basics/99-summary.rst

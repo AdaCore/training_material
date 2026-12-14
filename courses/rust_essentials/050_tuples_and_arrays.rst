@@ -32,10 +32,10 @@ Tuples and Arrays
 
 .. container:: PRELUDE END
 
-.. include:: 050_tuples_and_arrays/00_introduction.rst
-.. include:: 050_tuples_and_arrays/01_arrays.rst
-.. include:: 050_tuples_and_arrays/02_tuples.rst
-.. include:: 050_tuples_and_arrays/03_patterns_and_destructuring.rst
+.. include:: 050_tuples_and_arrays/01-introduction.rst
+.. include:: 050_tuples_and_arrays/02-arrays.rst
+.. include:: 050_tuples_and_arrays/03-tuples.rst
+.. include:: 050_tuples_and_arrays/04-patterns_and_destructuring.rst
 .. include:: 050_tuples_and_arrays/88-tuples_and_arrays.lab.rst
-.. include:: 050_tuples_and_arrays/99_summary.rst
+.. include:: 050_tuples_and_arrays/99-summary.rst
 

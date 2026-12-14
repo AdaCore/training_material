@@ -32,12 +32,12 @@ Standard Library Traits
 
 .. container:: PRELUDE END
 
-.. include:: 120_standard_library_traits/00-introduction.rst
-.. include:: 120_standard_library_traits/01-overview.rst
-.. include:: 120_standard_library_traits/02-comparisons.rst
-.. include:: 120_standard_library_traits/03-operators.rst
-.. include:: 120_standard_library_traits/04-type_conversions.rst
-.. include:: 120_standard_library_traits/05-io_traits.rst
-.. include:: 120_standard_library_traits/06-default_values.rst
+.. include:: 120_standard_library_traits/01-introduction.rst
+.. include:: 120_standard_library_traits/02-overview.rst
+.. include:: 120_standard_library_traits/03-comparisons.rst
+.. include:: 120_standard_library_traits/04-operators.rst
+.. include:: 120_standard_library_traits/05-type_conversions.rst
+.. include:: 120_standard_library_traits/06-io_traits.rst
+.. include:: 120_standard_library_traits/07-default_values.rst
 .. include:: 120_standard_library_traits/88-standard_library_traits.lab.rst
 .. include:: 120_standard_library_traits/99-summary.rst

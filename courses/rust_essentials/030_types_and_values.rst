@@ -32,9 +32,9 @@ Types and Values
 
 .. container:: PRELUDE END
 
-.. include:: 030_types_and_values/00_introduction.rst
-.. include:: 030_types_and_values/02_variables.rst
-.. include:: 030_types_and_values/03_types.rst
-.. include:: 030_types_and_values/04_arithmetic.rst
+.. include:: 030_types_and_values/01-introduction.rst
+.. include:: 030_types_and_values/02-variables.rst
+.. include:: 030_types_and_values/03-types.rst
+.. include:: 030_types_and_values/04-arithmetic.rst
 .. include:: 030_types_and_values/88-types_and_values.lab.rst
-.. include:: 030_types_and_values/99_summary.rst
+.. include:: 030_types_and_values/99-summary.rst

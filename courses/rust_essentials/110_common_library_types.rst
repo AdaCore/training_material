@@ -32,11 +32,11 @@ Common Library Types
 
 .. container:: PRELUDE END
 
-.. include:: 110_common_library_types/00-introduction.rst
-.. include:: 110_common_library_types/01-overview.rst
-.. include:: 110_common_library_types/02-option.rst
-.. include:: 110_common_library_types/03-result.rst
-.. include:: 110_common_library_types/04-string.rst
-.. include:: 110_common_library_types/05-vec.rst
+.. include:: 110_common_library_types/01-introduction.rst
+.. include:: 110_common_library_types/02-overview.rst
+.. include:: 110_common_library_types/03-option.rst
+.. include:: 110_common_library_types/04-result.rst
+.. include:: 110_common_library_types/05-string.rst
+.. include:: 110_common_library_types/06-vec.rst
 .. include:: 110_common_library_types/88-common_library_types.lab.rst
 .. include:: 110_common_library_types/99-summary.rst

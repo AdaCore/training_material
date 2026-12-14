@@ -32,11 +32,11 @@ Pattern Matching
 
 .. container:: PRELUDE END
 
-.. include:: 080_pattern_matching/00_introduction.rst
-.. include:: 080_pattern_matching/01_patterns.rst
-.. include:: 080_pattern_matching/02_match.rst
-.. include:: 080_pattern_matching/03_destructuring_structs.rst
-.. include:: 080_pattern_matching/04_destructuring_enums.rst
-.. include:: 080_pattern_matching/05_let_control_flow.rst
+.. include:: 080_pattern_matching/01-introduction.rst
+.. include:: 080_pattern_matching/02-patterns.rst
+.. include:: 080_pattern_matching/03-match.rst
+.. include:: 080_pattern_matching/04-destructuring_structs.rst
+.. include:: 080_pattern_matching/05-destructuring_enums.rst
+.. include:: 080_pattern_matching/06-let_control_flow.rst
 .. include:: 080_pattern_matching/88-pattern_matching.lab.rst
-.. include:: 080_pattern_matching/99_summary.rst
+.. include:: 080_pattern_matching/99-summary.rst

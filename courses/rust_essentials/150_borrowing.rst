@@ -32,8 +32,8 @@ Borrowing
 
 .. container:: PRELUDE END
 
-.. include:: 150_borrowing/00_introduction.rst
-.. include:: 150_borrowing/01_borrowing_a_value.rst
-.. include:: 150_borrowing/04_interior_mutability.rst
+.. include:: 150_borrowing/01-introduction.rst
+.. include:: 150_borrowing/02-borrowing_a_value.rst
+.. include:: 150_borrowing/05-interior_mutability.rst
 .. include:: 150_borrowing/88-borrowing.lab.rst
-.. include:: 150_borrowing/99_summary.rst
+.. include:: 150_borrowing/99-summary.rst

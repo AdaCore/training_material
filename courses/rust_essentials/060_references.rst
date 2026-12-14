@@ -32,11 +32,11 @@ References
 
 .. container:: PRELUDE END
 
-.. include:: 060_references/00_introduction.rst
-.. include:: 060_references/01_shared_references.rst
-.. include:: 060_references/02_mutable_references.rst
-.. include:: 060_references/03_binding_vs_reference.rst
-.. include:: 060_references/04_reference_validity.rst
-.. include:: 060_references/05_slices.rst
+.. include:: 060_references/01-introduction.rst
+.. include:: 060_references/02-shared_references.rst
+.. include:: 060_references/03-mutable_references.rst
+.. include:: 060_references/04-binding_vs_reference.rst
+.. include:: 060_references/05-reference_validity.rst
+.. include:: 060_references/06-slices.rst
 .. include:: 060_references/88-references.lab.rst
-.. include:: 060_references/99_summary.rst
+.. include:: 060_references/99-summary.rst
