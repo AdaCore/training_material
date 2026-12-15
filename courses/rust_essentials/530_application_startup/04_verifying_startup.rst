@@ -6,9 +6,9 @@ Verifying Startup
 Build-Time and Run-Time Verification
 --------------------------------------
 
-**Successful linking does not prove correct startup**
+**Successful linking does not ensure correct startup**
 
-* Build-time checks
+* Build-time checks (manual or automated)
 
   * Match ABI and signature to the startup contract
 

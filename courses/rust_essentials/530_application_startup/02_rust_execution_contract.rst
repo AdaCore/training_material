@@ -12,11 +12,11 @@ Startup Guarantees for Rust
    :width: 100%
    :align: center
 
-* Requires stack setup before any use of the stack
+* Requires a usable, properly aligned stack before first use
 
 * Requires static initialization before any use of static values
 
-* Must rely only on documented hardware and startup guarantees
+* Requires any additional processor setup defined by the target
 
 .. warning::
 
@@ -33,9 +33,9 @@ Static Initialization in Rust
 
 * Static initializers are evaluated at compile time
 
-* Assume both static items have storage in the linked program
+* Assume static items have storage in the linked program
 
-* Rust code assumes the declared initial values are available
+* Compiler assumes static items have their declared initial values
 
 * Startup must establish these values before code relies on them
 
@@ -43,15 +43,13 @@ Static Initialization in Rust
 
   * Writable storage may need initialization at startup
 
-* Rust does not prescribe ``.data`` or ``.bss`` placement
+.. note::
 
-  * Startup must account for the actual linked memory layout
+  Static storage initialization depends on the target and linked memory layout
 
 --------------------------------------
 When Startup Guarantees Are Violated
 --------------------------------------
-
-**Even safe Rust code relies on valid startup state**
 
 * Assume bytes for :rust:`RETRY_LIMIT` encode 7 instead of 3
 

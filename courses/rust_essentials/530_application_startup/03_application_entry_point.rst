@@ -2,11 +2,11 @@
 Application Entry Point
 =========================
 
---------------------
-no_std and no_main
---------------------
+-------------------------------
+no_std and no_main Attributes
+-------------------------------
 
-**Both attributes apply at the crate root**
+**Both attributes are applied at the crate root**
 
 * :rust:`#![no_std]` disables automatic linking with :rust:`std`
 
@@ -14,7 +14,7 @@ no_std and no_main
 
   * Does not prevent explicit linkage with :rust:`std`
 
-  * Our example assumes no crate links :rust:`std`
+  * Entry point examples assume no linked :rust:`std`
 
 * :rust:`#![no_main]` controls the generated entry symbol
 
@@ -30,21 +30,23 @@ no_std and no_main
 Entry Point Contract
 ----------------------
 
-* Assume provided startup calls ``application_entry`` after setup
+* Assume startup calls an entry function after setup
+
+  * Named :rust:`application_entry` in the following examples
 
 * Application entry, reset and image entry addresses may differ
 
-* Both sides must agree on the function signature and ABI
+* Startup caller and entry function must agree on the signature and ABI
 
-  * ABI means application binary interface
+  * Application binary interface (ABI)
 
-  * It includes rules for passing arguments and returning values
+  * Defines how arguments and return values are passed
 
   * Caller uses the target's C ABI and passes no arguments
 
   * :rust:`extern "C"` selects the matching ABI
 
-  * Our entry function takes no parameters
+  * :rust:`application_entry` takes no parameters
 
 * Our startup support has no return handling
 
@@ -82,21 +84,23 @@ Safety of Exported Symbols
 
   * Reserve ``application_entry`` for this function alone
 
-* Conflicting symbols may cause a link failure
+* Symbol names may conflict across linked inputs
 
-* A collision can bind a call to the wrong function
+  * Another definition may export the same symbol name
 
-  * Calling it with the wrong ABI causes undefined behavior
+* Two possible consequences of symbol conflicts
+
+  * Linker fails to resolve the conflict
+
+  * Linker resolves a call to the wrong function
+
+    * Calling it with the wrong ABI causes undefined behavior
 
 * Compiler type checks do not establish symbol uniqueness
-
-* This attribute does not declare an unsafe function
 
 ------------------------------
 Declaring the Entry Function
 ------------------------------
-
-**Entry excerpt without startup code or panic support**
 
 .. code:: rust
 
@@ -120,13 +124,15 @@ Panic Strategy and Panic Handler
 
 * Compiler panic strategy determines whether panics can unwind
 
-  * Unwinding can exit calls while running cleanup code
+  * Unwinding can run destructors while propagating up the call stack
 
-  * Select a strategy supported by the target
+* Select a panic strategy supported by the target
 
 * Panic handler defines the response to a panic
 
-  * Our executable needs exactly one panic handler
+  * Executables require exactly one panic handler
+
+  * Without :rust:`std`, the application or a dependency provides it
 
   * :rust:`#[panic_handler]` marks the panic handler
 
