@@ -11,8 +11,9 @@ Runtime Responsibilities
 * **Language and compiler**
 
   - Enforce language rules such as bounds checks
-  - May call memory-copy or software arithmetic helpers
-  - Required helpers must be available when linking
+  - Required helper routines must be available at link time
+
+    * Compiler may insert calls to memory-copy or arithmetic helpers
 
 * **Libraries**
 
@@ -30,9 +31,21 @@ Who Provides What?
 
 *One operation may rely on several sources of support*
 
-.. image:: rust_essentials/540_application_support.svg
-   :width: 100%
-   :align: center
+* **Language and compiler**
 
-* Rows classify responsibilities, not execution layers
-* A failed bounds check also needs panic support
+  - Bounds checks (e.g. array indexing)
+  - Failed bounds checks trigger a panic
+
+* :rust:`core` **library**
+
+  - Provides :rust:`Result` for error returns
+  - Provides support for initiating panics
+
+* **Platform and application**
+
+  - Provide services for writing text to a destination
+
+* **Panic handler**
+
+  - Provided by :rust:`std` when linked
+  - Otherwise provided by the application or a dependency

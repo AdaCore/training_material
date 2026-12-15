@@ -16,8 +16,7 @@ Error-Handling Choices
   - Choose to panic if normal execution cannot continue
   - :rust:`panic!` triggers a panic explicitly
   - Some operations panic automatically on failure
-
-* A panic interrupts normal control flow
+  - A panic interrupts normal control flow
 
 .. note::
 
@@ -40,7 +39,8 @@ Checked Indexing
 * Compiler inserts bounds checks when needed
 * :rust:`read_limit_direct(1)` returns :rust:`20`
 * :rust:`read_limit_direct(3)` panics before element access
-* No element or error value is returned on the panic path
+
+  - No element or error value is returned on the panic path
 
 -------------------------------
 Returning a Recoverable Error
@@ -96,11 +96,8 @@ Turning an Error into a Panic
 
 * :rust:`require_limit(1)` returns :rust:`20`
 * :rust:`require_limit(3)` panics because :rust:`unwrap` sees :rust:`Err`
-* Normal return requires a valid index
-
-.. tip::
-
-  Prefer :rust:`read_limit` for unvalidated external requests
+* :rust:`require_limit` expects valid indices
+* :rust:`read_limit` accepts unvalidated external requests
 
 --------------------------------
 Result Does Not Prevent Panics

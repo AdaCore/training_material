@@ -2,9 +2,9 @@
 Panic Diagnostics and Response
 ================================
 
------------------------------------
-PanicInfo Carries Diagnostic Data
------------------------------------
+----------------------------
+Reading the Panic Location
+----------------------------
 
 **Reading panic information does not produce output**
 
@@ -20,26 +20,6 @@ PanicInfo Carries Diagnostic Data
 
 * :rust:`location()` returns an :rust:`Option` with source location data
 * :rust:`source_line` returns :rust:`Some` with the line number or :rust:`None`
-* :rust:`message()` exposes the panic message for formatting
-
-------------------------------
-Writing Text Through a Trait
-------------------------------
-
-**Caller supplies the writer; its implementation defines the destination**
-
-.. code:: rust
-
-  use core::fmt::{self, Write};
-  fn report(output: &mut impl Write) -> fmt::Result {
-      output.write_str("R2-D2 started")
-  }
-
-* :rust:`Write` defines an interface for writing text
-* :rust:`fmt::Result` is :rust:`Result<(), fmt::Error>`
-* :rust:`Ok(())` means the writer accepted the entire text
-* :rust:`Err` may follow a partial write
-* Delivery beyond the writer and timing are not guaranteed
 
 -------------------------------------------
 Diagnostics Must Not Prevent the Response
@@ -55,7 +35,6 @@ Diagnostics Must Not Prevent the Response
 * Perform required safety actions first if they cannot wait
 * Optional diagnostics must not block the required response
 * Required reporting needs a verified failure and timing contract
-* The :rust:`Write` trait alone does not establish these guarantees
 
 ---------------------------------------
 From Panic Information to Diagnostics
@@ -63,11 +42,10 @@ From Panic Information to Diagnostics
 
 **Alternative handler attempts diagnostics before looping**
 
-* Assume :rust:`source_line` is provided
+* Assume :rust:`platform::try_report_panic` is provided
 
-  - Signature :rust:`fn(Option<u32>) -> core::fmt::Result`
-  - Meets prior diagnostic contracts, even on failure
-  - Fits the deadline and delays no urgent action
+  - Signature :rust:`fn(Option<u32>) -> Result<(), core::fmt::Error>`
+  - Meets all prior contracts, even on failure
 
 .. code:: rust
 

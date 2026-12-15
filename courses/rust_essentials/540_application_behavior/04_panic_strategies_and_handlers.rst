@@ -23,37 +23,42 @@ Panic Strategies
 Selecting the Panic Strategy
 ------------------------------
 
-**Set the strategy in the package or workspace root manifest**
+**Set the strategy in the package or workspace root** ``Cargo.toml``
 
 .. code:: toml
 
-  # Cargo.toml
   [profile.dev]
   panic = "abort"
-
   [profile.release]
   panic = "abort"
 
 * ``cargo build`` normally uses the **dev** profile
 * ``cargo build --release`` uses the **release** profile
 * Target and linked crates must support the strategy
-* This setting does not define the handler
+
+.. note::
+
+  This setting does not define the handler
 
 ------------------------------
 Why Provide a Panic Handler?
 ------------------------------
 
+* **Executables with** :rust:`std`
+
+  - :rust:`std` provides the panic handler
+
+* **Executables without** :rust:`std`
+
+  - Require exactly one panic handler
+  - Application defines it or uses one from a dependency
+  - Reusable libraries can leave this choice to the application
+
 * **Crate configuration with** :rust:`#![no_std]`
 
-  - Selects the :rust:`core` prelude
-  - Disables automatic linking of :rust:`std` in that crate
+  - Disables automatic linking of :rust:`std`
   - Does not forbid linking :rust:`std`
-  - Does not choose a panic strategy
-
-* **Final executable without** :rust:`std`
-
-  - Needs exactly one panic handler, possibly from a dependency
-  - Reusable libraries can leave this choice to the application
+  - Does not select a panic strategy
 
 .. note::
 
