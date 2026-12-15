@@ -34,4 +34,4 @@ Hello World!
 
 .. include:: 020_hello_world/01-hello_world.rst
 .. include:: 020_hello_world/02-creating_a_program.rst
-.. include:: 020_hello_world/99-summary.rst    
+.. include:: 020_hello_world/99-summary.rst

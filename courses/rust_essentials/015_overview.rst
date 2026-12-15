@@ -38,4 +38,4 @@ Overview
 
 .. include:: 015_overview/01-what_is_rust.rst
 .. include:: 015_overview/02-benefits_of_rust.rst
-.. include:: 015_overview/03-tooling.rst    
+.. include:: 015_overview/03-tooling.rst
