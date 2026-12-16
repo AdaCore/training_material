@@ -30,7 +30,7 @@ All compilers/run-times support these "core concepts" of Ada
 
 .. note::
 
-  * Language-Based Concurrency is available on most run-times 
+  * Language-Based Concurrency is available on most run-times
 
 ---------------------------
 Specialized Needs Annexes
@@ -40,18 +40,22 @@ In addition to the "core concepts", Ada compilers can also support
 
 * Real-Time Systems
 
-   * Multi-tasking issues such as priority and timing
+  * Multi-tasking issues such as priority and timing
+
+* Systems Programming
+
+  * Low-level facilities for hardware interaction
 
 * Numerics
 
-   * Complex arithmetic, improved floating point accuracy, and very large numbers
+  * Complex arithmetic, improved floating point accuracy, and very large numbers
 
 * High-Integrity Systems
 * Information systems
 
 .. note::
 
-   They implement no additional syntax, and may be present or not depending on the compiler/run-time
+  They implement no additional syntax, and may be present or not depending on the compiler/run-time
 
 ------------------------------
 Language Examination Summary
@@ -59,14 +63,14 @@ Language Examination Summary
 
 * Three main goals
 
-   - **Reliability**, maintainability
-   - Programming as a **human** activity
-   - Efficiency
+  - **Reliability**, maintainability
+  - Programming as a **human** activity
+  - Efficiency
 
 * Easy-to-use
 
-   - ...and hard to misuse
-   - Very **few pitfalls** and exceptions
+  - ...and hard to misuse
+  - Very **few pitfalls** and exceptions
 
 -----------------------------------
 So Why Isn't Ada Used Everywhere?
