@@ -117,7 +117,6 @@ Declaring the Entry Function
 
 * Empty loop illustrates return type :rust:`!` (no normal return)
 
-
 ----------------------------------
 Panic Strategy and Panic Handler
 ----------------------------------
@@ -131,11 +130,9 @@ Panic Strategy and Panic Handler
 * Panic handler defines the response to a panic
 
   * Executables require exactly one panic handler
-
-  * Without :rust:`std`, the application or a dependency provides it
-
+  * Provided by :rust:`std` when linked
+  * Otherwise provided by the application or a dependency
   * :rust:`#[panic_handler]` marks the panic handler
-
   * :rust:`core::panic::PanicInfo` describes the panic
 
 * Panic behavior must meet the application's requirements

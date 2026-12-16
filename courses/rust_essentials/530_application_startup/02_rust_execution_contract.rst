@@ -12,11 +12,11 @@ Startup Guarantees for Rust
    :width: 100%
    :align: center
 
-* Requires a usable, properly aligned stack before first use
+* Application requires
 
-* Requires static initialization before any use of static values
-
-* Requires any additional processor setup defined by the target
+  * A usable, properly aligned stack before first use
+  * Static initialization before any use of static values
+  * Any additional processor setup defined by the target
 
 .. warning::
 
