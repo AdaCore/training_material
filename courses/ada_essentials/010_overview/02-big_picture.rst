@@ -36,7 +36,7 @@ All compilers/run-times support these "core concepts" of Ada
 Specialized Needs Annexes
 ---------------------------
 
-In addition to the "core concepts", Ada compilers can also support 
+In addition to the "core concepts", Ada compilers can also support
 
 * Real-Time Systems
 
