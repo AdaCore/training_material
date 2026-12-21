@@ -57,7 +57,8 @@ Variant Record Types
 
   * :ada:`case` block must be **last** part of definition
 
-    * Only **one** per record
+    * Must cover all possible discriminant values
+	* Only **one** per record
     * Can have nested case blocks
 
 -----------------------
@@ -66,12 +67,14 @@ Constraining a Record
 
 * A record object with *fixed* discriminant values is :dfn:`constrained`
 
-  * Discriminant can be fixed explicitly in an object declaration
-  * Discriminant is fixed by initial value assignement
+  * Its active variant is locked and cannot change
+  
+* A record is *constrained* in one of two ways
 
-    * if discriminant has no default value
-
-* Discriminant governing a variant part determines which variant is selected
+  * Via a discriminant constraint in the object declaration
+  * By its initial value
+  
+    * if the discriminant has no default
 
 ----------------------------
 Constrained Variant Record
@@ -95,11 +98,6 @@ Constrained Variant Record
 
   Pat : Person (Student);
   Sam : Person := (Faculty, 33, 5);
-
-* :ada:`Pat` is constrained in its declaration by :ada:`Person (Student)`
-* :ada:`Sam` is constrained by its initialization :ada:`(Faculty, 33, 5)`
-
-    * :ada:`Person` has no default discriminant
 
 * Each object of :ada:`Person` has three components, but it depends on :ada:`Group`
 
@@ -196,12 +194,9 @@ Unconstrained Variant Record Example
 .. code:: Ada
 
   Sam := (Faculty, 28, 20);
-  if Pat.Group = Student then
-    -- Pat.Group := Faculty; -- ILLEGAL
-    Pat := (Faculty, Pat.Age, 1);
-  else
-    Sam := Pat;
-  end if;
+  Sam := Pat;
+  -- Pat.Group := Faculty; -- ILLEGAL
+  Pat := (Faculty, Pat.Age, 1);
 
 --------------------------
 Union vs. Variant Record
@@ -240,7 +235,7 @@ Quiz
 
   .. container:: column
 
-    Which component(s) does :ada:`Variant_Object` contain?
+    Which variant component(s) does :ada:`Variant_Object` contain?
 
     A. :ada:`Variant_Object.Value,`
        :ada:`Variant_Object.State`
