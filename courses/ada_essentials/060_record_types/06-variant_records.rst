@@ -68,12 +68,12 @@ Constraining a Record
 * A record object with *fixed* discriminant values is :dfn:`constrained`
 
   * Its active variant is locked and cannot change
-  
+
 * A record is *constrained* in one of two ways
 
   * Via a discriminant constraint in the object declaration
   * By its initial value
-  
+
     * if the discriminant has no default
 
 ----------------------------
