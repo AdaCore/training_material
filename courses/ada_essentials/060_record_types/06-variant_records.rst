@@ -6,7 +6,7 @@ Variant Records
 Discriminated Record Types
 ----------------------------
 
-**Uses a** :dfn:`discriminant` **to specify characteristics of the record**
+**Use a** :dfn:`discriminant` **to specify characteristics of the record**
 
   * Can determine either
 
@@ -115,18 +115,18 @@ Constrained Variant Example
 Discriminant Checks
 ---------------------
 
-* Compiler can detect some problems
+**Accessing components of inactive variants raises** :ada:`Constraint_Error`
 
-  .. code:: Ada
-    :font-size: footnotesize
+.. code:: Ada
+  :font-size: footnotesize
 
-    procedure Do_Something (Param : in out Person) is
-    begin
-      Param.Age := Param.Age + 1;
-      Param.Pubs := Param.Pubs + 1;
-    end Do_Something;
+  procedure Do_Something (Param : in out Person) is
+  begin
+    Param.Age := Param.Age + 1;
+    Param.Pubs := Param.Pubs + 1;
+  end Do_Something;
 
-* More often clashes are run-time errors
+* **Compile-time detection**
 
   .. code:: Ada
 
@@ -137,7 +137,7 @@ Discriminant Checks
 
     warning: Constraint_Error will be raised at run time
 
-* Compiler knows :ada:`Pubs` is not visible
+* **Run-time detection**
 
   .. code:: Ada
 
@@ -148,9 +148,9 @@ Discriminant Checks
 
     raised CONSTRAINT_ERROR : discriminant check failed
 
-  * Only at run-time is the discriminant for :ada:`Param` known
+* :ada:`Pat := Sam;` also triggers a compiler warning
 
-  * :ada:`Pat := Sam;` would be a compiler warning because the constraints do not match
+  * Discriminant constraints do not match
 
 ------------------------------------------
 Variant Record With Default Discriminant
@@ -202,16 +202,6 @@ Unconstrained Variant Record Example
   Sam := Pat;
   -- Pat.Group := Faculty; -- ILLEGAL
   Pat := (Faculty, Pat.Age, 1);
-
---------------------------
-Union vs. Variant Record
---------------------------
-
-* Kind of :dfn:`storage overlay`
-
-   + Similar to :C:`union` in C
-   + Preserves **type checking**
-   + Object size **is related to** discriminant
 
 ------
 Quiz
