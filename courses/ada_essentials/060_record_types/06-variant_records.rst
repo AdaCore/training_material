@@ -13,7 +13,7 @@ Discriminated Record Types
 
     * ...but follows special rules
 
-  * Must be of a discrete or access type
+  * Must be a discrete or access type
   * All objects remain the same record type, regardless of discriminant value
 
   .. code:: ada
@@ -74,7 +74,7 @@ Constraining a Record
   * Via a discriminant constraint in the object declaration
   * By its initial value
 
-    * if the discriminant has no default
+    * If the discriminant has no default
 
 ----------------------------
 Constrained Variant Record
@@ -155,7 +155,7 @@ Variant Record With Default Discriminant
    :font-size: footnotesize
 
   type Person_Group is (Student, Faculty);
-  type Person (Group : Person_Group := Student) is -- default value
+  type Person (Group : Person_Group := Student) is -- Default value
   record
      Age : Positive;
      case Group is
@@ -252,7 +252,7 @@ Quiz
 
   * Discriminant has a value (1) which is in range, so no run-time error
 
-  * :ada:`Valid` is 1, so it enters the :ada:`when others` block on line 7.
+  * :ada:`Valid` is 1, so the :ada:`when others` block on line 7 is selected.
     The block only contains component :ada:`Number`.
 
 ------
