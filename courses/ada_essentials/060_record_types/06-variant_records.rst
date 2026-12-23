@@ -6,15 +6,19 @@ Variant Records
 Discriminated Record Types
 ----------------------------
 
-**A** :dfn:`discriminated record` **uses a special field (**:dfn:`discriminant`**) to specify characteristics of the record**
+**Uses a** :dfn:`discriminant` **to specify characteristics of the record**
 
-  * Can determine component bounds or which components are selected
+  * Can determine either
+
+    * Component bounds
+    * Which components are selected
+
   * Used syntactically like a component
 
     * ...but follows special rules
 
   * Must be a discrete or access type
-  * All objects remain the same record type, regardless of discriminant value
+  * Objects of the same record type can have different discriminant values
 
   .. code:: ada
     :font-size: footnotesize
@@ -30,10 +34,10 @@ Variant Record Types
 * Special case of discriminated records
 * Discriminant must be used to specify the :dfn:`variant part`
 
-  * :ada:`case` block controls visibility of components
+  * :ada:`case` block controls which components are selected
   * Must be a discrete type
 
-* Components listed will only be visible if choice matches discriminant
+* Components listed will only be selected if choice matches discriminant
 
   * Component names must be unique (even across variants)
 
@@ -58,7 +62,7 @@ Variant Record Types
   * :ada:`case` block must be **last** part of definition
 
     * Must cover all possible discriminant values
-	* Only **one** per record
+    * Only **one** per record
     * Can have nested case blocks
 
 -----------------------
@@ -69,16 +73,17 @@ Constraining a Record
 
   * Its active variant is locked and cannot change
 
-* A record is *constrained* in one of two ways
+* A record can be *constrained* by
 
-  * Via a discriminant constraint in the object declaration
-  * By its initial value
+  * A discriminant constraint in the object declaration
+  * Declaring it with a constrained subtype
+  * Its initial value
 
     * If the discriminant has no default
 
-----------------------------
-Constrained Variant Record
-----------------------------
+-----------------------------
+Constrained Variant Example
+-----------------------------
 
 .. code:: Ada
 
@@ -106,9 +111,9 @@ Constrained Variant Record
 
 * Aggregate specifies all components, *including* the discriminant
 
------------------------------
-Constrained Record Use Case
------------------------------
+---------------------
+Discriminant Checks
+---------------------
 
 * Compiler can detect some problems
 
